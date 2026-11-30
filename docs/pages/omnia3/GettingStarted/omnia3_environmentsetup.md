@@ -45,3 +45,15 @@ After the development environment setup ends, a new browser tab with local Omnia
 | **Webmail**                   | http://host.docker.internal:16561 |
 
 _Note: For development environment version 3.5.119 and below, the database username and password were, respectively, "omnia@omnia" and "omnia"_
+
+## 4. Browser Configuration
+
+Since local dev experience uses HTTP, it may be required to mark the Docker address as secure on the browser.
+
+On Chrome and Chromium-based browsers, the flag _Insecure origins treated as secure_ must be activated, and the docker address added.
+
+Example on Chrome:
+
+![Chrome Flag](images\dev_experience_flag.png){: .image-center}
+
+
