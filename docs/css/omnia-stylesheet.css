@@ -415,15 +415,35 @@ pre { padding: 14px 16px; font-size: 13.5px; line-height: 1.55; }
 pre code, .highlight pre, div.highlighter-rouge pre {
   background: transparent; border: 0; padding: 0; color: inherit; font-size: inherit;
 }
-/* Rouge tokens (css/syntax.css) are tuned for a light surface, so code
-   blocks stay light in dark mode to keep every token readable. */
+/* Rouge tokens (css/syntax.css) are tuned for a light surface, so dark mode
+   re-colours code blocks with a dark palette (GitHub-dark inspired). */
 :root[data-theme="dark"] pre,
 :root[data-theme="dark"] .highlight,
-:root[data-theme="dark"] div.highlighter-rouge { --pre-bg: #f3f5f8; --pre-text: #1f2937; border-color: #3a4656; }
+:root[data-theme="dark"] div.highlighter-rouge { --pre-bg: #0d1117; --pre-text: #e6edf3; border-color: #2f3a48; }
+:root[data-theme="dark"] .highlight .c, :root[data-theme="dark"] .highlight .cm, :root[data-theme="dark"] .highlight .c1, :root[data-theme="dark"] .highlight .cs, :root[data-theme="dark"] .highlight .cp { color: #8b949e; }
+:root[data-theme="dark"] .highlight .k, :root[data-theme="dark"] .highlight .kc, :root[data-theme="dark"] .highlight .kd, :root[data-theme="dark"] .highlight .kn, :root[data-theme="dark"] .highlight .kp, :root[data-theme="dark"] .highlight .kr, :root[data-theme="dark"] .highlight .kt, :root[data-theme="dark"] .highlight .o, :root[data-theme="dark"] .highlight .ow { color: #ff7b72; }
+:root[data-theme="dark"] .highlight .s, :root[data-theme="dark"] .highlight .sb, :root[data-theme="dark"] .highlight .sc, :root[data-theme="dark"] .highlight .sd, :root[data-theme="dark"] .highlight .s1, :root[data-theme="dark"] .highlight .s2, :root[data-theme="dark"] .highlight .se, :root[data-theme="dark"] .highlight .sh, :root[data-theme="dark"] .highlight .si, :root[data-theme="dark"] .highlight .sx, :root[data-theme="dark"] .highlight .sr, :root[data-theme="dark"] .highlight .ss { color: #a5d6ff; }
+:root[data-theme="dark"] .highlight .m, :root[data-theme="dark"] .highlight .mf, :root[data-theme="dark"] .highlight .mh, :root[data-theme="dark"] .highlight .mi, :root[data-theme="dark"] .highlight .mo, :root[data-theme="dark"] .highlight .il, :root[data-theme="dark"] .highlight .no, :root[data-theme="dark"] .highlight .bp { color: #79c0ff; }
+:root[data-theme="dark"] .highlight .nc, :root[data-theme="dark"] .highlight .nn, :root[data-theme="dark"] .highlight .nf, :root[data-theme="dark"] .highlight .ne, :root[data-theme="dark"] .highlight .nl, :root[data-theme="dark"] .highlight .py { color: #d2a8ff; }
+:root[data-theme="dark"] .highlight .nt, :root[data-theme="dark"] .highlight .nb { color: #7ee787; }
+:root[data-theme="dark"] .highlight .nv, :root[data-theme="dark"] .highlight .vc, :root[data-theme="dark"] .highlight .vg, :root[data-theme="dark"] .highlight .vi, :root[data-theme="dark"] .highlight .na, :root[data-theme="dark"] .highlight .nd, :root[data-theme="dark"] .highlight .ni { color: #ffa657; }
+:root[data-theme="dark"] .highlight .err { color: #ffa198; background: transparent; }
+:root[data-theme="dark"] .highlight .gd { color: #ffa198; background-color: rgba(248, 81, 73, .18); }
+:root[data-theme="dark"] .highlight .gi { color: #7ee787; background-color: rgba(46, 160, 67, .2); }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) pre,
   :root:not([data-theme="light"]) .highlight,
-  :root:not([data-theme="light"]) div.highlighter-rouge { --pre-bg: #f3f5f8; --pre-text: #1f2937; border-color: #3a4656; }
+  :root:not([data-theme="light"]) div.highlighter-rouge { --pre-bg: #0d1117; --pre-text: #e6edf3; border-color: #2f3a48; }
+  :root:not([data-theme="light"]) .highlight .c, :root:not([data-theme="light"]) .highlight .cm, :root:not([data-theme="light"]) .highlight .c1, :root:not([data-theme="light"]) .highlight .cs, :root:not([data-theme="light"]) .highlight .cp { color: #8b949e; }
+  :root:not([data-theme="light"]) .highlight .k, :root:not([data-theme="light"]) .highlight .kc, :root:not([data-theme="light"]) .highlight .kd, :root:not([data-theme="light"]) .highlight .kn, :root:not([data-theme="light"]) .highlight .kp, :root:not([data-theme="light"]) .highlight .kr, :root:not([data-theme="light"]) .highlight .kt, :root:not([data-theme="light"]) .highlight .o, :root:not([data-theme="light"]) .highlight .ow { color: #ff7b72; }
+  :root:not([data-theme="light"]) .highlight .s, :root:not([data-theme="light"]) .highlight .sb, :root:not([data-theme="light"]) .highlight .sc, :root:not([data-theme="light"]) .highlight .sd, :root:not([data-theme="light"]) .highlight .s1, :root:not([data-theme="light"]) .highlight .s2, :root:not([data-theme="light"]) .highlight .se, :root:not([data-theme="light"]) .highlight .sh, :root:not([data-theme="light"]) .highlight .si, :root:not([data-theme="light"]) .highlight .sx, :root:not([data-theme="light"]) .highlight .sr, :root:not([data-theme="light"]) .highlight .ss { color: #a5d6ff; }
+  :root:not([data-theme="light"]) .highlight .m, :root:not([data-theme="light"]) .highlight .mf, :root:not([data-theme="light"]) .highlight .mh, :root:not([data-theme="light"]) .highlight .mi, :root:not([data-theme="light"]) .highlight .mo, :root:not([data-theme="light"]) .highlight .il, :root:not([data-theme="light"]) .highlight .no, :root:not([data-theme="light"]) .highlight .bp { color: #79c0ff; }
+  :root:not([data-theme="light"]) .highlight .nc, :root:not([data-theme="light"]) .highlight .nn, :root:not([data-theme="light"]) .highlight .nf, :root:not([data-theme="light"]) .highlight .ne, :root:not([data-theme="light"]) .highlight .nl, :root:not([data-theme="light"]) .highlight .py { color: #d2a8ff; }
+  :root:not([data-theme="light"]) .highlight .nt, :root:not([data-theme="light"]) .highlight .nb { color: #7ee787; }
+  :root:not([data-theme="light"]) .highlight .nv, :root:not([data-theme="light"]) .highlight .vc, :root:not([data-theme="light"]) .highlight .vg, :root:not([data-theme="light"]) .highlight .vi, :root:not([data-theme="light"]) .highlight .na, :root:not([data-theme="light"]) .highlight .nd, :root:not([data-theme="light"]) .highlight .ni { color: #ffa657; }
+  :root:not([data-theme="light"]) .highlight .err { color: #ffa198; background: transparent; }
+  :root:not([data-theme="light"]) .highlight .gd { color: #ffa198; background-color: rgba(248, 81, 73, .18); }
+  :root:not([data-theme="light"]) .highlight .gi { color: #7ee787; background-color: rgba(46, 160, 67, .2); }
 }
 
 /* ---------- 9. Tables ---------- */
@@ -606,20 +626,20 @@ hr.shaded { background: transparent; box-shadow: none; border-top: 1px solid var
   gap: 6px;
   padding: 3px 9px;
   font: 600 12px/1.6 var(--font-sans);
-  color: #3b4657;
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid #cfd6e0;
+  color: var(--text-muted);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   cursor: pointer;
-  opacity: 0;
+  opacity: 0.8; /* always visible; full opacity on hover/focus */
   transition: opacity .15s, background-color .15s;
 }
 .has-copy-button:hover .copy-code-btn,
+.copy-code-btn:hover,
 .copy-code-btn:focus-visible,
 .copy-code-btn.is-copied { opacity: 1; }
-.copy-code-btn:hover { background: #fff; color: #0a58a8; }
-.copy-code-btn.is-copied { color: #17653a; border-color: #2e9e5b; }
-@media (hover: none) { .copy-code-btn { opacity: 1; } }
+.copy-code-btn:hover { background: var(--accent-soft); color: var(--accent-strong); }
+.copy-code-btn.is-copied { color: var(--ok-fg); border-color: var(--ok-bd); }
 /* a block nested in a code container that already has a button must not get two */
 .has-copy-button .has-copy-button .copy-code-btn { display: none; }
 

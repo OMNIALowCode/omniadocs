@@ -46,8 +46,18 @@
 
       var timer;
       btn.addEventListener("click", function () {
-        var code = pre.querySelector("code") || pre;
-        copyText(code.textContent.replace(/\n$/, "")).then(function () {
+        // the button may live inside <pre>, so never include its own label in the copied text
+        var code = pre.querySelector("code");
+        var text;
+        if (code) {
+          text = code.textContent;
+        } else {
+          var clone = pre.cloneNode(true);
+          var own = clone.querySelector(".copy-code-btn");
+          if (own) { own.parentNode.removeChild(own); }
+          text = clone.textContent;
+        }
+        copyText(text.replace(/\n$/, "")).then(function () {
           btn.classList.add("is-copied");
           btn.querySelector(".copy-code-label").textContent = "Copied";
           btn.querySelector("i").className = "fa fa-check";
