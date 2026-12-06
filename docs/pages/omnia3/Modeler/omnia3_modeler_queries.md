@@ -105,7 +105,7 @@ _NOTE: Since the query executes on the tenant database schema, it's important to
 On the right of the _SQL Query_ there's a sidebar containing all the compiled **view's** of the model and respective **columns** and **types**. You can also **type search** for a view and column identifier.
 
 <p align="center">
-  <img src="/images/modeler/ViewsTree.png">
+  <img src="/images/modeler/ViewsTree.png" alt="Views tree">
 </p>
 
 It's possible to **drag** (hold the mouse click on) each _view_ or _column's_ _name_ and **drop** it (release the mouse click) on the _SQL Query_ on left. There's also an option to generate a `SELECT` script for each _view_. Check each example below:
@@ -141,13 +141,13 @@ On Advanced Queries, it's possible to define the output structure. This structur
 On queries for entities with _System_ data source, the query output structure can be filled automatically. To set the query output structure automatically, on the advanced query editor navigate to Columns tab and click on the _Auto-fill_ button:
 
 <p align="center">
-  <img src="/images/modeler/Modeler_Query_Autofill.jpg">
+  <img src="/images/modeler/Modeler_Query_Autofill.jpg" alt="Modeler query autofill">
 </p>
 
 The query will be validated, executed and the structure will be suggested.
 
 <p align="center">
-  <img src="/images/modeler/Modeler_Query_Autofill_Result.jpg">
+  <img src="/images/modeler/Modeler_Query_Autofill_Result.jpg" alt="Modeler query autofill result">
 </p>
 
 This suggestion can be edited and new columns can be added manually.

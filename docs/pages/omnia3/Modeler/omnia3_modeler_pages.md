@@ -98,13 +98,13 @@ Let's evaluate an example of these properties in action. The scenario we're usin
 When we're on a behaviour of a first level collection, the _indexes_ property contains only one key named after the _forEach_ element, _orderLinesForEach_:
 
 <p align="center">
-  <img src="/images/modeler/Modeler-Behaviour-Indexes.jpg">
+  <img src="/images/modeler/Modeler-Behaviour-Indexes.jpg" alt="Modeler behaviour indexes">
 </p>
 
 The property _currentElement_ will contain the properties and the data of the _orderLines_ element being iterated:
 
 <p align="center">
-  <img src="/images/modeler/Modeler-Behaviour-CurrentElement.jpg">
+  <img src="/images/modeler/Modeler-Behaviour-CurrentElement.jpg" alt="Modeler behaviour current element">
 </p>
 
 At last, the _currentIndex_ is a integer that represents the position of the current element in the collection.
@@ -114,13 +114,13 @@ At last, the _currentIndex_ is a integer that represents the position of the cur
 When we're on a behaviour of a nested collection, the _indexes_ property contains multiple keys, one for each _forEach_ element. In this scenario we'll have two keys, _orderLinesForEach_ and _orderLinesorderWarehouseForEach_:
 
 <p align="center">
-  <img src="/images/modeler/Modeler-Nested-Behaviour-Indexes.jpg">
+  <img src="/images/modeler/Modeler-Nested-Behaviour-Indexes.jpg" alt="Modeler nested behaviour indexes">
 </p>
 
 The property _currentElement_ will contain the properties and the data of the _orderWarehouse_ element being iterated:
 
 <p align="center">
-  <img src="/images/modeler/Modeler-Nested-Behaviour-CurrentElement.jpg">
+  <img src="/images/modeler/Modeler-Nested-Behaviour-CurrentElement.jpg" alt="Modeler nested behaviour current element">
 </p>
 
 At last, the _currentIndex_ has the same behaviour as in a first level collection.
@@ -307,7 +307,7 @@ On modeler, navigate to a page and on the right side menu open option **_Drag to
 On this menu option, you can find all internal Components along with Components imported from a package:
 
 <p align="center">
-  <img src="/images/modeler/Modeler-Components-List.jpg">
+  <img src="/images/modeler/Modeler-Components-List.jpg" alt="Modeler components list">
 </p>
 
 You can drag one to the Page preview area and drop it in the intended location. When the component is dropped, it is transformed into a page _Element_ that references said Component, and you can change its configuration. Each Component exposes a different set of Attributes, Events and Styles that you can configure while modeling.

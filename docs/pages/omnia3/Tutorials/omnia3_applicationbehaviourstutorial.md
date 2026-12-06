@@ -26,7 +26,7 @@ It is necessary to have completed the steps in the [Advanced Tutorial](omnia3_ad
 1. Access your modeling area and create a new _Generic Entity_, by accessing the **_Business / Generic Entities_** menu option, and clicking "**_Add New_**". Set its name as "**_Currency_**", and define it as a **_root entity_**
 
     <p align="center">
-        <img src="/images/tutorials/applicationbehaviours/create-generic-currency.jpg">
+        <img src="/images/tutorials/applicationbehaviours/create-generic-currency.jpg" alt="Create generic currency">
     </p>
 
 2. Now let's create references to your newly created _Generic Entity_. Go to **_Business / Agents_** and select "**Company**", and add a new **reference attribute**:
@@ -73,7 +73,7 @@ It is necessary to have completed the steps in the [Advanced Tutorial](omnia3_ad
      - **Size**: 2;
 
     <p align="center">
-        <img src="/images/tutorials/applicationbehaviours/purchase-order-layout.jpg">
+        <img src="/images/tutorials/applicationbehaviours/purchase-order-layout.jpg" alt="Purchase order layout">
     </p>
 
 4. Now that we have all the elements created, let's review our **Entity Behaviours** to fetch the **_Company_** and **_Supplier_** currencies and retrieve the rate between them.
@@ -200,7 +200,7 @@ It is necessary to have completed the steps in the [Advanced Tutorial](omnia3_ad
    - **Fully Qualified Name**: Newtonsoft.Json.Linq
 
     <p align="center">
-        <img src="/images/tutorials/applicationbehaviours/application-behaviour-namespaces.jpg">
+        <img src="/images/tutorials/applicationbehaviours/application-behaviour-namespaces.jpg" alt="Application behaviour namespaces">
     </p>
 
 7. Build & Deploy model
@@ -215,7 +215,7 @@ It is necessary to have completed the steps in the [Advanced Tutorial](omnia3_ad
 10. Create a new Purchase Order and select a "_Company_" and a "_Supplier_" to verify that the "_Rate_" is automatically calculated when you **change the "Supplier"**, and that's it, your first Application Behaviour is complete!
 
     <p align="center">
-        <img src="/images/tutorials/applicationbehaviours/tutorial-result.jpg">
+        <img src="/images/tutorials/applicationbehaviours/tutorial-result.jpg" alt="Tutorial result">
     </p>
 
 Our next tutorial is about Data Sources, [click here](omnia3_datasourcetutorial.md) to get started right away.

@@ -19,11 +19,11 @@ This tutorial assumes that you have created a OMNIA tenant, and are logged in as
 
 1.  Start by selecting the tenant where you are going to model, and you will be redirected to the modeling area.
 
-    ![Homepage_Dashboard](/images/tutorials/beginner/Modeler-Homepage.PNG)
+    ![Homepage dashboard](/images/tutorials/beginner/Modeler-Homepage.PNG)
 
 2.  Through the left side menu, access the option **_Agents / Add new_** on the top right side, and set its _Name_ as **Company**.
 
-    ![Modeler_Create_Agent](/images/tutorials/expensemanagement/Modeler-Add-Agent.PNG)
+    ![Modeler create agent](/images/tutorials/expensemanagement/Modeler-Add-Agent.PNG)
 
 3.  Return to the **_Agents / Add new_** and set its _Name_ as **Employee**.
 
@@ -33,13 +33,13 @@ This tutorial assumes that you have created a OMNIA tenant, and are logged in as
 
 6.  On the right side of the top bar, click second button and select option **_Application_** to be redirected to application area. Then, on left side menu, click on **_Configurations / Company / Create new_** to create a new Company. Define its _Code_ and _Name_.
 
-    ![Application_Create_Agent](/images/tutorials/expensemanagement/Application-Add-Agent.PNG)
+    ![Application create agent](/images/tutorials/expensemanagement/Application-Add-Agent.PNG)
 
 7.  Follow the same process of the previous step to create a new **Employee** and **Expenses**.
 
 8.  Go back to modeling area (through the top bar, by accessing the option **_Modeler_**) and create a new **Commitment** with _Name_ set as **ExpenseRefundRequest**, **Expenses** as the resource to be exchanged, **Employee** as provider agent and **Company** as receiver agent.
 
-    ![Modeler_Create_Commitment](/images/tutorials/expensemanagement/Modeler-Add-Commitment.PNG)
+    ![Modeler create commitment](/images/tutorials/expensemanagement/Modeler-Add-Commitment.PNG)
 
 9.  Still on Commitment **_ExpenseRefundRequest_**, create a new **Attribute**, by clicking the button **Add new / Primitive** on the top right side, and setting its _Name_ to **ExpenseAmount**, _Type_ as **_Decimal_**, and as required by checking option _Is required?_. Additionally, set _\_amount_ attribute as read-only.
 
@@ -51,7 +51,7 @@ This tutorial assumes that you have created a OMNIA tenant, and are logged in as
 
 13. Go back to application area (through the top bar option) and create a new **Currency**. Set its _Code_ as EUR and _name_ as Euro.
 
-    ![Application_Create_Agent](/images/tutorials/expensemanagement/Application-Create-Currency.PNG)
+    ![Application create agent](/images/tutorials/expensemanagement/Application-Create-Currency.PNG)
 
 14. Access the option **_Series / ExpenseReportSerie / Add new_** and set its _Code_ as **A**, and _Name_ as **Expenses Report Serie**.
 
@@ -61,7 +61,7 @@ This tutorial assumes that you have created a OMNIA tenant, and are logged in as
 
 17. Click on button **Add new / Collection** to add an **Attribute** to your **Document**. Set its _Name_ as **ExpenseLines**, _Type_ as **_Commitment / ExpenseRefundRequest_**.
 
-    ![Modeler_Add_Commitment_Attribute](/images/tutorials/expensemanagement/Modeler-Add-ExpenseReport-ExpenseRefundRequest.PNG)
+    ![Modeler add commitment attribute](/images/tutorials/expensemanagement/Modeler-Add-ExpenseReport-ExpenseRefundRequest.PNG)
 
     - Add a new **Reference** attribute to your **Document**. Set its _Name_ as **Currency**, _Type_ as **_Generic Entity / Currency_**, and as required by checking option _Is required?_.
 
@@ -79,11 +79,11 @@ This tutorial assumes that you have created a OMNIA tenant, and are logged in as
 
 20. (**Optional**) Navigate to **Data Source** _System_, and on tab “Behaviour References“ define a reference for .NET assembly System.Net.Http
 
-    ![Modeler_Create_Reference](/images/tutorials/expensemanagement/Modeler-Add-Behaviour-Dependency.PNG)
+    ![Modeler create reference](/images/tutorials/expensemanagement/Modeler-Add-Behaviour-Dependency.PNG)
 
     Navigate to **Document** _ExpenseReport_ and click on tab _Behaviour Namespace_ to add a reference to namespace System.Net.Http
 
-    ![Modeler_Add_Namespace](/images/tutorials/expensemanagement/Modeler-ExpenseReport-Add-Namespace.PNG)
+    ![Modeler add namespace](/images/tutorials/expensemanagement/Modeler-ExpenseReport-Add-Namespace.PNG)
 
     Add a new **Action Behaviour**, in order to return automatically your updated _Exchange Rate_, based on an external API . Set _GetRateData_ as Code, and the attribute as _Currency_. Paste the following code:
 
@@ -138,6 +138,6 @@ This tutorial assumes that you have created a OMNIA tenant, and are logged in as
 
 25. Go to application and validate User Interface changes, by creating a new **ExpenseReport** document. The interface should be equal to the one below:
 
-    ![Application_ExpenseReport_Result](/images/tutorials/expensemanagement/Application-ExpenseReport-Result.PNG)
+    ![Application expense report result](/images/tutorials/expensemanagement/Application-ExpenseReport-Result.PNG)
 
     So, here you have it, a simple and descriptive Expense Report, completely built on **OMNIA Platform 3.0**!

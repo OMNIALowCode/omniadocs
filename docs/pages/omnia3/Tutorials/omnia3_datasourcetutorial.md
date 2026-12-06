@@ -28,31 +28,31 @@ If you do not have a tenant yet, please follow the steps of the [Tenant Creation
 1.  Start by selecting the tenant where you are going to model, and you will be redirected to the modeling area (if you only have one tenant, redirection will be automatic).
 
     <p align="center">
-        <img src="/images/tutorials/beginner/Modeler-Homepage.jpg">
+        <img src="/images/tutorials/beginner/Modeler-Homepage.jpg" alt="Modeler homepage">
     </p>
 
 2.  Through the left side menu, create a new Data Source by accessing the option **_Business / Data Sources_** on the top right button **Add new**. Set its _Name_ as "ExternalAPI", Behaviour Runtime as Internal and its Data Access Runtime as External. Leave it as not requiring a connector.
 
     <p align="center">
-        <img src="/images/tutorials/datasource/datasource-add-new.jpg">
+        <img src="/images/tutorials/datasource/datasource-add-new.jpg" alt="Datasource add new">
     </p>
 
 3.  Navigate to tab **Behaviour Dependencies** and add a new **File Dependency** reference to .NET assembly System.Net.Http
 
     <p align="center">
-        <img src="/images/tutorials/datasource/datasource-add-file-dependency.jpg">
+        <img src="/images/tutorials/datasource/datasource-add-file-dependency.jpg" alt="Datasource add file dependency">
     </p>
 
 4.  Create a new Agent with _Name_ "Employee", and set it as using the external data source "ExternalAPI" that you created earlier.
 
     <p align="center">
-        <img src="/images/tutorials/datasource/create-agent-employee.jpg">
+        <img src="/images/tutorials/datasource/create-agent-employee.jpg" alt="Create agent employee">
     </p>
 
 5.  Navigate to tab **Behaviour Namespaces** and add a reference to namespace System.Net.Http
 
     <p align="center">
-        <img src="/images/tutorials/datasource/employee-add-behaviour-namespace.jpg">
+        <img src="/images/tutorials/datasource/employee-add-behaviour-namespace.jpg" alt="Employee add behaviour namespace">
     </p>
 
 6.  Still on _Agent_ **Employee**, navigate to tab **_Data Behaviours_**, and define the C# code to be executed on **Create**. This behaviour will be used to perform a POST request to the external Application when we create an instance of the Employee on the OMNIA platform. Copy and paste the following code:
@@ -204,11 +204,11 @@ If you do not have a tenant yet, please follow the steps of the [Tenant Creation
 
 12. On Application area, create a new instance of the ExternalAPI data source (Configurations > ExternalAPI), with code "ReqRes".
 
-    ![Application-Create-DataSource](/images/tutorials/datasource/create-datasource-instance.jpg)
+    ![Application create data source](/images/tutorials/datasource/create-datasource-instance.jpg)
 
 13. On left side menu, navigate to Configurations / Employee, and check that the list is filled with data retrieved from the external data source.
 
-    ![Application_List_DataSource](/images/tutorials/datasource/datasource-employee-list.jpg)
+    ![Application list data source](/images/tutorials/datasource/datasource-employee-list.jpg)
 
 ## 4. Add Employee to Purchase Document
 
@@ -234,7 +234,7 @@ If you do not have a tenant yet, please follow the steps of the [Tenant Creation
 
 2. Now let's add an entity behaviour (OnChange - Employee) to our document, so that our employee selection fills the "EmployeeName" field automatically. Select the "Get Entity" accelerator and make sure you have the following configuration:
 
-   ![Accelerator_GetEntity_ChangeEmployee](/images/tutorials/datasource/accelerator-configuration.jpg)
+   ![Accelerator get entity change employee](/images/tutorials/datasource/accelerator-configuration.jpg)
 
    - **Entity Behaviour Name**: _"OnChange_Employee"_
    - **Add Data Source to Accelerator Code**:
@@ -268,6 +268,6 @@ If you do not have a tenant yet, please follow the steps of the [Tenant Creation
 
 3. Build & Deploy and go to your application, create a new Purchase Order Document, select the available External API, and select one of the three available employees. Check that the "Requested by employee" field fills automatically, as demonstrated in the image bellow:
 
-   ![DataSources_Tutorial_End](/images/tutorials/datasource/tutorial-result.jpg)
+   ![Data sources tutorial end](/images/tutorials/datasource/tutorial-result.jpg)
 
 Now that you know how to use Data Sources, we recommend you to take a look at [this tutorial](omnia3_primaveraconnectortutorial.html) where you will learn how to expose an on-premise Data Source to OMNIA.

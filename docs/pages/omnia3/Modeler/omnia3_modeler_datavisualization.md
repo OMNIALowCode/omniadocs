@@ -123,13 +123,13 @@ To add a new element check the right sidebar in the **User Interface**, where yo
 **Lists** - Available lists in current model
 
 <p align="center">
-  <img src="/images/modeler/AddUIAvailableLists.jpg">
+  <img src="/images/modeler/AddUIAvailableLists.jpg" alt="Add UI available lists">
 </p>
 
 **Add new Element** - Elements available to add to the current entity
 
 <p align="center">
-  <img src="/images/modeler/AddUINewElement.jpg">
+  <img src="/images/modeler/AddUINewElement.jpg" alt="Add UI new element">
 </p>
 
 Simply select the opinion you desire, and drag and drop the attribute or element type in the entities User Interface Dashboard.

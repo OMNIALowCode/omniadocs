@@ -666,3 +666,13 @@ hr.shaded { background: transparent; box-shadow: none; border-top: 1px solid var
 #back-to-top.is-visible { opacity: 1; visibility: visible; transform: none; }
 #back-to-top:hover, #back-to-top:focus { background: var(--accent-strong); color: var(--accent-contrast); text-decoration: none; }
 @media print { #back-to-top, .copy-code-btn { display: none !important; } }
+
+/* ---------- 18. 404 page ---------- */
+.not-found { text-align: center; padding: 24px 0 8px; }
+.not-found-code { font-size: 96px; font-weight: 800; line-height: 1; letter-spacing: -0.04em; margin: 0; color: var(--accent); }
+.not-found-lead { font-size: 18px; color: var(--text-muted); max-width: 40em; margin: 8px auto 24px; }
+.not-found .btn { margin: 4px; }
+.not-found h2 { border: 0; margin-top: 40px; }
+.not-found-links { list-style: none; padding: 0; margin: 12px auto; max-width: 36em; text-align: left; }
+.not-found-links li { padding: 10px 14px; margin: 6px 0; background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius); }
+.not-found-links a { font-weight: 600; }

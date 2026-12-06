@@ -24,19 +24,19 @@ If you do not have a deployment yet, please view the instructions for [Deploying
 1. Start by opening your web browser, access your OMNIA Platform subscription with the url you've been given and **_sign in_** to your account, with your registration email and password, respectively.
 
 <p align="center">
-    <img src="/images/tutorials/tenantcreation/Application-Login.PNG">
+    <img src="/images/tutorials/tenantcreation/Application-Login.PNG" alt="Application login">
 </p>
 
 2. Select the option **_Go to Tenants management_** on the inferior section of the menu.
 
 <p align="center">
-    <img src="/images/tutorials/tenantcreation/Application-Select-Tenant.PNG">
+    <img src="/images/tutorials/tenantcreation/Application-Select-Tenant.PNG" alt="Application select tenant">
 </p>
 
 3. Create a new **_Tenant_**, by clicking the button **_Add new_** on the top right side, and setting its **_Code_** and **_Name_**.
 
     <p align="center">
-       <img src="/images/tutorials/tenantcreation/Management-Create-Tenant.PNG">
+       <img src="/images/tutorials/tenantcreation/Management-Create-Tenant.PNG" alt="Management create tenant">
    </p>
 
    **Everything's ready** for your **first glimpse** into **OMNIA Platform**, with [**OMNIA's Beginner Tutorial**](omnia3_beginnertutorial.html).

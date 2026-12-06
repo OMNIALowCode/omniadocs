@@ -27,12 +27,12 @@ If you do not have a tenant yet, please follow the steps of the [Tenant Creation
 
 2. Through the left side menu, create a new API Client by accessing the option **_API Clients / Add new / API_** on the top right side. Set its Name as "Tutorial API Client"
 
-   ![Management_Create_APIClient](/images/tutorials/apiclient/Manangement-Create-ApiClient.jpg)
+   ![Management create API client](/images/tutorials/apiclient/Manangement-Create-ApiClient.jpg)
 
    Right after creating, a modal should be shown with the Client Username, ID and Secret that you'll use to consume OMNIA API. Copy the Client Username, ID and Secret to a safe location.
 
    <p align="center">
-       <img src="/images/tutorials/apiclient/Management-ApiClient-Credentials.jpg">
+       <img src="/images/tutorials/apiclient/Management-ApiClient-Credentials.jpg" alt="Management API client credentials">
    </p>
 
 3. Now its time to define the access privileges for the API Client. Through the left side menu, access option "Security > Roles". Locate the tenant Administration role (composed by the tenant code with prefix "Administration". E.g. AdministrationDemoTenant).
@@ -52,7 +52,7 @@ If you do not have a tenant yet, please follow the steps of the [Tenant Creation
     ![Postman oAuth Config](/images/tutorials/apiclient/oauth-config.png)
 
     <p align="center">
-        <img src="/images/tutorials/apiclient/newAccessToken.jpg">
+        <img src="/images/tutorials/apiclient/newAccessToken.jpg" alt="New access token">
     </p>
 
     - Grant Type: Set as "Client Credentials"
@@ -76,7 +76,7 @@ If you do not have a tenant yet, please follow the steps of the [Tenant Creation
     ````
 
         <p align="center">
-            <img src="/images/tutorials/apiclient/POSTresponse.jpg">
+            <img src="/images/tutorials/apiclient/POSTresponse.jpg" alt="Pos tresponse">
         </p>
 
 5.  Click on send and check the OMNIA API's response. If request was made successfully, a 201 Created status code is the expected result. Validate the response - it should return a JSON object showing what was created.
@@ -87,7 +87,7 @@ If you do not have a tenant yet, please follow the steps of the [Tenant Creation
 
 7.  Check that the response body has the data previously inserted on the POST request:
 
-    ![Postman_Configure_AccessToken](/images/tutorials/apiclient/postman_GETresponse.jpg)
+    ![Postman configure access token](/images/tutorials/apiclient/postman_GETresponse.jpg)
 
 Now that you have completed our API Client tutorial, feel free to explore our API by testing other requests. Remember that the Modeling area is also available via API, so that you can create and change your models programmatically.
 

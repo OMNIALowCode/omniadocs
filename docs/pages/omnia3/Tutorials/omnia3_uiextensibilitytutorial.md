@@ -64,4 +64,4 @@ It is necessary to have completed the steps in the [Beginner tutorial](omnia3_be
 
 5. Build the model and go to application, create a new **Purchase Order Document**, and check the "**_Order fulfilled?_**" option before submitting it. Now reopen it and verify that all fields are now _read only_.
 
-   ![PurchaseOrderDocument_readOnly](/images/tutorials/advanced/Application-PurchaseOrder-Closed.jpg)
+   ![Purchase order document read only](/images/tutorials/advanced/Application-PurchaseOrder-Closed.jpg)

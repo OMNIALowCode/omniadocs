@@ -9,7 +9,7 @@ folder: omnia3
 
 ## 1. OMNIA Platform
 
-![Connector architecture](images\platform_overview.png){: .image-center}
+![OMNIA platform overview diagram](images\platform_overview.png){: .image-center}
 
 ###   1.1 Applications
 

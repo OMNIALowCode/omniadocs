@@ -19,12 +19,12 @@ This tutorial assumes that you have created a OMNIA tenant, and are logged in as
 
 1. Start by selecting the tenant where you are going to model, and you will be redirected to the modeling area.
 
-   ![Homepage_Dashboard](/images/tutorials/beginner/Modeler-Homepage.PNG)
+   ![Homepage dashboard](/images/tutorials/beginner/Modeler-Homepage.PNG)
 
 2. Create a new **Agent**, and set its _Code_ to **Company**.
 3. Return to **_Agents / Add new_**, and set its _Code_ as **Employee**.
 
-   ![Modeler_Create_Agent](/images/tutorials/workflowtutorial/Modeler-Agent-Employee.PNG)
+   ![Modeler create agent](/images/tutorials/workflowtutorial/Modeler-Agent-Employee.PNG)
 
 4. Create a new **Resource**, and set its _Code_ to **Task**.
 5. Access the option **_Versioning / Builds / Create new_**.
@@ -35,7 +35,7 @@ This tutorial assumes that you have created a OMNIA tenant, and are logged in as
 
 8. Go back to Modeling area and create a new **Event** with _Code_ set as **Executedtask**, **Task** as the _resource_ to be exchanged, **Employee** as provider agent, and **Company** as receiver agent.
 
-   ![Event_Executed task](/images/tutorials/workflowtutorial/Event-TaskList.PNG)
+   ![Event executed task](/images/tutorials/workflowtutorial/Event-TaskList.PNG)
 
 9. Add a new **Generic Entity**, and set the code as _Project_.
 
@@ -53,7 +53,7 @@ This tutorial assumes that you have created a OMNIA tenant, and are logged in as
 
 14. On **_Data Analytics / Dashboards_**, create a new dashboard and set **Home** as _Code_, so the dashboard will be visible on application’s homepage.
 
-    ![Modeler_Create_Dashboard](/images/tutorials/workflowtutorial//Modeler-Create-Dashboard.PNG)
+    ![Modeler create dashboard](/images/tutorials/workflowtutorial//Modeler-Create-Dashboard.PNG)
 
 15. Add lists to **Dashboard**. Set **Executedtask** as _Code_, its List as **Executedtask_List** (created previously) and position it in the first Row and Column, with Size six. Set its label as **Executed Tasks**.
 
@@ -73,7 +73,7 @@ This tutorial assumes that you have created a OMNIA tenant, and are logged in as
 
     - Add a new Attribute to your Document. Set its _Code_ as **ReportLines** and Type as **_Event / ExecutedTask_**.
 
-    ![Modeler_Create_Dashboard](/images/tutorials/workflowtutorial/Attribute-EmployeeName.PNG)
+    ![Modeler create dashboard](/images/tutorials/workflowtutorial/Attribute-EmployeeName.PNG)
 
 18. Go back to **Generic Entity**, and add a new **Attribute** to **Project**. Set its _Code_ as **_SheetID_**, and its type as **_Primitive / Text_**.
 

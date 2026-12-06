@@ -27,11 +27,11 @@ If you do not have a tenant yet, please follow the steps of the [Tenant Creation
 
 1. Start by selecting the tenant where you are going to model and you will be redirected to the modeling area (if you only have one tenant, redirection will be automatic).
 
-   ![Homepage_Dashboard](/images/tutorials/beginner/Modeler-Homepage.jpg)
+   ![Homepage dashboard](/images/tutorials/beginner/Modeler-Homepage.jpg)
 
 2. Through the left side menu, access the option **_Business / Agents_** and click on the top right side button **_Add new_**. Set its _Name_ as **Company**.
 
-   ![Modeler_Create_Agent](/images/tutorials/beginner/Modeler-Create-Agent.PNG)
+   ![Modeler create agent](/images/tutorials/beginner/Modeler-Create-Agent.PNG)
 
 3. Return to the **_Agents_** list and click on button **_Add new_** to add a new Agent. Set its _Name_ as **Supplier**.
 
@@ -41,21 +41,21 @@ If you do not have a tenant yet, please follow the steps of the [Tenant Creation
 
 6. On the right side of the top bar, click the options button and select the option **_Application_** (Refresh the page so you can see the option). You'll be redirected to the application area.
 
-   ![Modeler_Navigate_Application](/images/tutorials/beginner/Modeler-Navigate-Application.PNG)
+   ![Modeler navigate application](/images/tutorials/beginner/Modeler-Navigate-Application.PNG)
 
 7. Create a new **Company**, by selecting the option **_Configurations / Company_** and defining its _Code_ and _Name_.
 
-   ![Application_Create_Company](/images/tutorials/beginner/Application-Create-Company.PNG)
+   ![Application create company](/images/tutorials/beginner/Application-Create-Company.PNG)
 
 8. Follow the same process of the previous step to create a new **Supplier** and **Product**.
 
 9. Go back to the modeling area (**_Modeler_** - top right corner) and create a new **Commitment** with _Name_ set as **_GoodsPurchaseRequest_**, **Product** as the resource to be exchanged, **Supplier** as provider agent and **Company** as receiver agent.
 
-   ![Modeler_Create_Commitment](/images/tutorials/beginner/Modeler-Create-Commitment.PNG)
+   ![Modeler create commitment](/images/tutorials/beginner/Modeler-Create-Commitment.PNG)
 
 10. Add a new attribute ([more info here](omnia3_modeler_entities.html)) by clicking on button **Add new / Primitive**. Set its _Name_ as **UnitPrice**, _Type_ as **_Decimal_**, and as required by checking option _Is required?_.
 
-    ![Modeler_Create_Attribute](/images/tutorials/beginner/Modeler-Create-Commitment-Attribute.jpg)
+    ![Modeler create attribute](/images/tutorials/beginner/Modeler-Create-Commitment-Attribute.jpg)
 
 11. Edit the attribute **\_amount**, and check option _Is read only?_.
 
@@ -65,7 +65,7 @@ If you do not have a tenant yet, please follow the steps of the [Tenant Creation
 
 14. Click on **_Attributes / Add new / Collection_** in **Document**. Set its _Name_ as _OrderLines_, _Type_ as **Commitment > GoodsPurchaseRequest**.
 
-    ![Modeler_Create_Composite_Attribute](/images/tutorials/beginner/Modeler-Create-OrderLines-Attribute.PNG)
+    ![Modeler create composite attribute](/images/tutorials/beginner/Modeler-Create-OrderLines-Attribute.PNG)
 
 15. Build & Deploy model
 
@@ -101,6 +101,6 @@ Add a new attribute by clicking the button **Add new / Reference**. Set its _Nam
 
 24. Go to application and validate interface changes by creating a new **PurchaseOrder** document. The interface should be equal to the one below:
 
-    ![Application_Final_Interface](/images/tutorials/beginner/Application-View-PurchaseOrder.PNG)
+    ![Application final interface](/images/tutorials/beginner/Application-View-PurchaseOrder.PNG)
 
     **Congratulations** on completing your **first steps** with the **OMNIA Low-Code Development Platform** and welcome to the world of **development agility**! Now, it's time to **move** to our next challenge: [**OMNIA's Platform Advanced Tutorial**](omnia3_advancedtutorial.html).

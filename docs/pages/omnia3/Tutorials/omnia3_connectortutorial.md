@@ -34,7 +34,7 @@ Please download this [TransportationServices.csv](/images/tutorials/connector/Tr
     Right after creating the connector, a modal with its data should be shown. Copy the **Client Username**, **Client ID** and **Client Secret** to use later when configuring the Connector.
 
     <p align="center">
-        <img src="/images/tutorials/connector/CSVConnector.jpg">
+        <img src="/images/tutorials/connector/CSVConnector.jpg" alt="CSV connector">
     </p>
 
 3. Now we are going to grant the connector access privileges for the tenant. Access the option **_Security / Roles_**, and select Administration role for the tenant (composed by the tenant code with prefix "Administration". E.g. AdministrationDemoTenant)
@@ -231,7 +231,7 @@ Element: "**Transportation List**"
 - **Size**: 2
 
     <p align="center">
-        <img src="/images/tutorials/connector/ConnectorTutorial_Element_UI.PNG">
+        <img src="/images/tutorials/connector/ConnectorTutorial_Element_UI.PNG" alt="Connector tutorial element UI">
     </p>
 
 Element: "**Transportation**"
@@ -240,7 +240,7 @@ Element: "**Transportation**"
 - **Column**: 4
 - **Size**: 2
 
-  ![ConnectorTutorial_PurchaseDocumentEndOfTutorial](/images/tutorials/connector/tutorial_result.jpg) (if your UI doesn't match this one, don't worry, you've just skipped one or more tutorials along the way)
+  ![Connector tutorial purchase document end of tutorial](/images/tutorials/connector/tutorial_result.jpg) (if your UI doesn't match this one, don't worry, you've just skipped one or more tutorials along the way)
 
 That's it! Your Purchase Document now reads directly from a specific Data Source, and simulates the integration of a delivery system selection option alongside your order.
 

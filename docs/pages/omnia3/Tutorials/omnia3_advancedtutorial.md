@@ -28,17 +28,17 @@ It is necessary to have completed the steps in the [Beginner tutorial](omnia3_be
 1.  Go to the **Modeler** and edit the previously modeled document _PurchaseOrder_. Create a new **Attribute** by clicking the button **_Add new / Primitive_** on the top right side, and setting its **Name** and **Type** to **SupplierName** and **_Text_**, respectively. Set the attribute as **Read Only**.
 
      <p align="center">
-        <img src="/images/tutorials/advanced/native-api-add-attribute.jpg">
+        <img src="/images/tutorials/advanced/native-api-add-attribute.jpg" alt="Native API add attribute">
     </p>
 
 2.  Create a new **_Action Behaviour_** to fill the new attribute (on the _PurchaseOrder_ document, go to tab **Entity Behaviours** and click on **_Add new / (Action / Change)_**). Now let's use one of our development "Accelerators" to get our **_SupplierName_** from the **Agents** attribute "**\_name**". Set its name **GetSupplierName**, and **Supplier** as the attribute that triggers the behaviour:
 
     <p align="center">
-        <img src="/images/tutorials/advanced/accelerators-selection.jpg">
+        <img src="/images/tutorials/advanced/accelerators-selection.jpg" alt="Accelerators selection">
     </p>
 
     <p align="center">
-        <img src="/images/tutorials/advanced/accelerators-getEntity-example.jpg">
+        <img src="/images/tutorials/advanced/accelerators-getEntity-example.jpg" alt="Accelerators get entity example">
     </p>
 
     The output of the **_Get Entity C#_** accelerator should be as follow:
@@ -76,7 +76,7 @@ It is necessary to have completed the steps in the [Beginner tutorial](omnia3_be
 1. Go to the **Modeler** and click on option **Business / Data sources / System** to add references to this data source. Click on button **Add new > File Dependency** to add a new **Behaviour Dependency** for .NET assembly System.Net.Http
 
 <p align="center">
-    <img src="/images/tutorials/advanced/Modeler-Add-Behaviour-Dependency.jpg">
+    <img src="/images/tutorials/advanced/Modeler-Add-Behaviour-Dependency.jpg" alt="Modeler add behaviour dependency">
 </p>
 
 2. Edit the previously modeled resource _Product_. Create a new **Attribute** by clicking the button **Add new / Primitive** on the top right side, and setting its **Name** and **Type** to **Artist** and **_Text_**, respectively. Set the attribute as **Read Only**.
@@ -84,7 +84,7 @@ It is necessary to have completed the steps in the [Beginner tutorial](omnia3_be
 3. Navigate to tab **Behaviour Namespaces** and add namespace System.Net.Http
 
 <p align="center">
-    <img src="/images/tutorials/advanced/Modeler-Add-Behaviour-Namespace.jpg">
+    <img src="/images/tutorials/advanced/Modeler-Add-Behaviour-Namespace.jpg" alt="Modeler add behaviour namespace">
 </p>
 
 4. Create a new **Action Behaviour** to fill the new attribute (go to tab **_Entity Behaviours_** and click on **_Add new / Action_**). Set **_GetRecordData_** as **Name**, **_\_code_** as the attribute that triggers the behaviour, and paste the following code:
@@ -119,7 +119,7 @@ It is necessary to have completed the steps in the [Beginner tutorial](omnia3_be
 6. Go to **Application** area, and create a new **Product** resource. Observe that, when **Code** is identified (e.g. try with value 8540), the **Name** and **Artist** is automatically retrieved.
 
 <p align="center">
-    <img src="/images/tutorials/advanced/Application-Create-Product.jpg">
+    <img src="/images/tutorials/advanced/Application-Create-Product.jpg" alt="Application create product">
 </p>
 
 ## 4. Data Analysis
@@ -129,7 +129,7 @@ It is necessary to have completed the steps in the [Beginner tutorial](omnia3_be
 1. On your **Modeler** area, go to **_Query / Queries_** and click on button **_Add New_** to create a new query. Set **ProductsArtists_Query** as _Name_ and **_Resource / Product_** as _Type_.
 
 <p align="center">
-    <img src="/images/tutorials/advanced/Modeler-Create-Query.jpg">
+    <img src="/images/tutorials/advanced/Modeler-Create-Query.jpg" alt="Modeler create query">
 </p>
 
 2. Now open your query and click on **Add New** to add columns to it. Add a column with Alias **Code** and Path **\_code**.
@@ -138,7 +138,7 @@ It is necessary to have completed the steps in the [Beginner tutorial](omnia3_be
 4. On top right side, click on button **_More options / Generate list_** to create a new list based on the given query.
 
 <p align="center">
-    <img src="/images/tutorials/advanced/Modeler-Generate-List.jpg">
+    <img src="/images/tutorials/advanced/Modeler-Generate-List.jpg" alt="Modeler generate list">
 </p>
 
 ### Dashboards
@@ -146,19 +146,19 @@ It is necessary to have completed the steps in the [Beginner tutorial](omnia3_be
 1. On your **Modeler** area, go to **_User Interface / Dashboards_** and click on button **Add New** to create a new dashboard. Set **Home** as Name, so that the dashboard is visible on application's homepage.
 
 <p align="center">
-    <img src="/images/tutorials/advanced/Modeler-Create-Dashboard.jpg">
+    <img src="/images/tutorials/advanced/Modeler-Create-Dashboard.jpg" alt="Modeler create dashboard">
 </p>
 
 2. On the right sidebar select the third tab, identifiable by the **+** sign, and then select the first tab below. Verify there is a **ProductsArtists_QueryList** option listed. Press and hold down the list then drop it into the **Home** Dashboard.
 
 <p align="center">
-    <img src="/images/tutorials/advanced/Modeler-Drag-List-Dashboard.jpg">
+    <img src="/images/tutorials/advanced/Modeler-Drag-List-Dashboard.jpg" alt="Modeler drag list dashboard">
 </p>
 
 3. Click on the list and change its Label to **Products List** and Size to **6**. Don't forget to save your changes.
 
 <p align="center">
-    <img src="/images/tutorials/advanced/Modeler-Resize-List-Dashboard.jpg">
+    <img src="/images/tutorials/advanced/Modeler-Resize-List-Dashboard.jpg" alt="Modeler resize list dashboard">
 </p>
 
 4. **Build & Deploy** the model.

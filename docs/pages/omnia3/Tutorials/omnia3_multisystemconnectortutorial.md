@@ -46,11 +46,11 @@ This tutorial also requires an access to [Primavera ERP](https://pt.primaverabss
 
 2. Through the left side menu, create a new Agent by accessing the option **_Business / Agents_** and clicking the **_Add new_** button on the top right side. Set _"Company"_ as the Agent name.
 
-   ![Modeler create Agent_Company](/images/tutorials/multisystemconnector/Modeler-Create-Agent.PNG)
+   ![Modeler create agent company](/images/tutorials/multisystemconnector/Modeler-Create-Agent.PNG)
 
 3. Through the left side menu, create a new Generic Entity by accessing the option **_Business / Generic Entities_**. Set _"Artist"_ as its name.
 
-   ![Modeler create GenericEntity_Artist](/images/tutorials/multisystemconnector/Modeler-Create-GenericEntity.jpg)
+   ![Modeler create generic entity artist](/images/tutorials/multisystemconnector/Modeler-Create-GenericEntity.jpg)
 
 4. Build & Deploy model
 
@@ -60,7 +60,7 @@ This tutorial also requires an access to [Primavera ERP](https://pt.primaverabss
 
 7. Go to modeling area, and through the left side menu, create a new Data Source by accessing the option **_Business / Data Sources_** and clicking the **_Add new_** button on the top right side. Set its Name as "_Primavera_", Behaviour Runtime as _"Internal"_ and Data Access Runtime as _"External"_. Check the flag "Will be executed in a connector?"
 
-   ![Modeler create DataSource_Primavera](/images/tutorials/multisystemconnector/Modeler-Create-DataSource.jpg)
+   ![Modeler create data source primavera](/images/tutorials/multisystemconnector/Modeler-Create-DataSource.jpg)
 
 8. Navigate to tab _Behaviour Dependencies_, and create a **_File Dependency_** for each of the following Primavera assemblies:
 
@@ -71,11 +71,11 @@ This tutorial also requires an access to [Primavera ERP](https://pt.primaverabss
    5. ICmpBS100.dll
    6. CmpBE100.dll
 
-   ![Modeler_Primavera_Add_Dependency](/images/tutorials/multisystemconnector/Modeler-Primavera-Add-Dependency.jpg)
+   ![Modeler primavera add dependency](/images/tutorials/multisystemconnector/Modeler-Primavera-Add-Dependency.jpg)
 
 9. Create a new Agent with name _"Supplier"_, and set it as using the external data source _"Primavera"_ that you created earlier.
 
-   ![Modeler create Agent_Supplier](/images/tutorials/multisystemconnector/Modeler-Create-Agent-Supplier.jpg)
+   ![Modeler create agent supplier](/images/tutorials/multisystemconnector/Modeler-Create-Agent-Supplier.jpg)
 
 10. On Agent _"Supplier"_, navigate to tab _Behaviour Namespaces_, and define a reference for the following namespaces:
 
@@ -83,7 +83,7 @@ This tutorial also requires an access to [Primavera ERP](https://pt.primaverabss
     2. ErpBS100
     3. BasBE100
 
-    ![Modeler_Supplier_Add_Namespace](/images/tutorials/multisystemconnector/Modeler-Supplier-Add-ERP-Namespace.jpg)
+    ![Modeler supplier add namespace](/images/tutorials/multisystemconnector/Modeler-Supplier-Add-ERP-Namespace.jpg)
 
 11. Navigate to tab _"[Data Behaviours](omnia3_modeler_datasources.html)"_, and add a code expression to the _"ReadList"_ behaviour. This behaviour will be used for Query and List requests for this entity.
 
@@ -206,7 +206,7 @@ This tutorial also requires an access to [Primavera ERP](https://pt.primaverabss
 
 15. Go to application area, and create new instance of Primavera. The Connector value is the code defined earlier when the connector was created
 
-    ![Modeler create Primavera_Demo](/images/tutorials/multisystemconnector/Application-Create-Primavera.jpg)
+    ![Modeler create primavera demo](/images/tutorials/multisystemconnector/Application-Create-Primavera.jpg)
 
 16. List Suppliers. If prompted, select the Primavera instance and check that list is filled with ERP database Suppliers
 
@@ -214,7 +214,7 @@ This tutorial also requires an access to [Primavera ERP](https://pt.primaverabss
 
 18. Go to modeling area. Create a new Resource with name _"Product"_, and set it as using the external data source _"Primavera"_ that you created earlier.
 
-    ![Modeler create Resource_Product](/images/tutorials/multisystemconnector/Application-Create-Product.jpg)
+    ![Modeler create resource product](/images/tutorials/multisystemconnector/Application-Create-Product.jpg)
 
 19. On Resource _"Product"_, navigate to tab _Behaviour Namespaces_, and define a reference the following namespaces (define _External_ as Execution Location):
 
@@ -274,7 +274,7 @@ This tutorial also requires an access to [Primavera ERP](https://pt.primaverabss
 
    Set its Name as "_GoodsPurchaseRequest_", _"Product"_ as the resource to be exchanged, _"Supplier"_ as provider agent and _"Company"_ as receiver agent. Select _"Primavera"_ as Data Source.
 
-   ![Modeler create Commitment_GoodsPurchaseRequest](/images/tutorials/multisystemconnector/Modeler-Create-Commitment.jpg)
+   ![Modeler create commitment goods purchase request](/images/tutorials/multisystemconnector/Modeler-Create-Commitment.jpg)
 
 2. Edit the commitment "_GoodsPurchaseRequest_", and create the following **Reference** attributes:
 
@@ -285,11 +285,11 @@ This tutorial also requires an access to [Primavera ERP](https://pt.primaverabss
 
 4. Still on commitment "_GoodsPurchaseRequest_", edit attributes _"\_resource"_ and _"\_provider"_ and set attribute Primavera as the Data Source
 
-   ![Modeler edit Attribute_Resource](/images/tutorials/multisystemconnector/Modeler-Edit-Attribute.jpg)
+   ![Modeler edit attribute resource](/images/tutorials/multisystemconnector/Modeler-Edit-Attribute.jpg)
 
 5. Through the left side menu, create a new Document by accessing the option **_Business / Documents_**. Set its Name as "_PurchaseOrder_", and select _"Primavera"_ as Data Source.
 
-   ![Modeler create Document_PurchaseOrder](/images/tutorials/multisystemconnector/Modeler-Create-Document.jpg)
+   ![Modeler create document purchase order](/images/tutorials/multisystemconnector/Modeler-Create-Document.jpg)
 
 6. On Document "_PurchaseOrder_", add the following **Reference** attributes:
 
@@ -419,7 +419,7 @@ This tutorial also requires an access to [Primavera ERP](https://pt.primaverabss
 
     A possible final result is the following:
 
-    ![Modeler purchaseOrder UI_Result](/images/tutorials/multisystemconnector/Application-PurchaseOrder-UI.jpg)
+    ![Modeler purchase order UI result](/images/tutorials/multisystemconnector/Application-PurchaseOrder-UI.jpg)
 
 15. Build & Deploy model
 
@@ -431,11 +431,11 @@ This tutorial also requires an access to [Primavera ERP](https://pt.primaverabss
 
 1. Go to the **Modeler** and click on option **Business / Data sources / System** to add references to this data source. Click on button **Add new** to add a new **Behaviour Dependency** for .NET assembly System.Net.Http. Set _Execution Location_ as Internal.
 
-   ![Modeler Add_Dependency](/images/tutorials/advanced/Modeler-Add-Behaviour-Dependency.jpg)
+   ![Modeler add dependency](/images/tutorials/advanced/Modeler-Add-Behaviour-Dependency.jpg)
 
 2. On Commitment "_GoodsPurchaseRequest_", navigate to tab _Behaviour Namespaces_, and define a reference to namespace System.Net.Http
 
-   ![Modeler Add_Namespace](/images/tutorials/multisystemconnector/Modeler-Add-Namespace.jpg)
+   ![Modeler add namespace](/images/tutorials/multisystemconnector/Modeler-Add-Namespace.jpg)
 
 3. Navigate to tab _"[Entity Behaviours](omnia3_modeler_datasources.html)"_, and define an _"Action"_ behaviour to be executed when attribute \_resource is changed. This behaviour will be used to retrieve from LastFM API a unique album identifier.
 

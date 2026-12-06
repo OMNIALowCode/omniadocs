@@ -21,12 +21,12 @@ The concepts of this framework are:
   - <strong>Generic Entities</strong>.
     
 
-With these concepts REA found, there is an enourmous percentage of day-to-day businesses activities that can be easily described and, with OMNIA, made into a beautiful and simple web application.
+With these REA concepts, there is an enormous percentage of day-to-day businesses activities that can be easily described and, with OMNIA, made into a beautiful and simple web application.
  
 Now for a more detailed information about each concept: 
  
 
-  - <strong>Economic Resources</strong>: System entities that represent goods with comercial value and definable quantities. These goods are controlled by Economic Agents and are exchanged in financial transactions between two different Agents. Examples of Economic resources include Products, Money and Services;
+  - <strong>Economic Resources</strong>: System entities that represent goods with commercial value and definable quantities. These goods are controlled by Economic Agents and are exchanged in financial transactions between two different Agents. Examples of Economic resources include Products, Money and Services;
     
   - <strong>Economic Agents</strong>: System entities that represent individuals, or groups of individuals (i.e. a Company). These entities control Economic Resources and exchange them via financial transactions. Examples of Economic Agents include Clients, Companies or Employees;
     
@@ -61,13 +61,13 @@ And that’s what innovation nowadays is all about!</p>
 
 <p>OMNIA offers both development and deployment following-up on a 
 real-time basis, while deploying all your input and output to any 
-cloud-based system provider. Your information will never put at stake!</p>
+cloud-based system provider. Your information will never be put at stake!</p>
 
 
 <span><strong> GDPR Compliant</strong></span>
 
 <p>Developed in compliance with GDPR Regulation, OMNIA is here to help 
-your organization protecting and respecting the digital privacy of your 
+your organization protect and respect the digital privacy of your 
 customers. There’s one thing we know for sure: their rights will always 
 prevail!</p>
 
