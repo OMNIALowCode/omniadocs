@@ -15,6 +15,18 @@
 <link rel="stylesheet" href="css/boxshadowproperties.css">
 <!-- most color styles are extracted out to here -->
 <link rel="stylesheet" href="css/theme-blue.css">
+<!-- visual redesign layer: design tokens, dark mode. Keep LAST so it overrides the files above. -->
+<script>
+    /* apply the saved theme before first paint to avoid a light/dark flash */
+    (function () {
+        try {
+            var t = localStorage.getItem("omnia-docs-theme");
+            if (t === "dark" || t === "light") { document.documentElement.setAttribute("data-theme", t); }
+        } catch (e) { /* storage blocked: follow system preference */ }
+    })();
+</script>
+<link rel="stylesheet" href="css/omnia-stylesheet.css">
+<script src="{{ "js/theme.js" }}" defer></script>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script>
 
