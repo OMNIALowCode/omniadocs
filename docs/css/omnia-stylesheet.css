@@ -676,3 +676,31 @@ hr.shaded { background: transparent; box-shadow: none; border-top: 1px solid var
 .not-found-links { list-style: none; padding: 0; margin: 12px auto; max-width: 36em; text-align: left; }
 .not-found-links li { padding: 10px 14px; margin: 6px 0; background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius); }
 .not-found-links a { font-weight: 600; }
+
+/* ---------- 19. Full-text search results ---------- */
+#search-demo-container ul#results-container { width: 30em; max-width: 90vw; }
+ul#results-container li { list-style: none; margin: 0; }
+ul#results-container li a {
+  display: block;
+  padding: 8px 12px;
+  line-height: 1.35;
+  white-space: normal;
+}
+ul#results-container li.is-active > a,
+ul#results-container li a:hover {
+  background-color: var(--accent-soft);
+  text-decoration: none;
+}
+.search-title { display: block; font-weight: 650; color: var(--text); }
+.search-snippet { display: block; margin-top: 2px; font-size: 12.5px; color: var(--text-muted); }
+ul#results-container li.is-active .search-title { color: var(--accent-strong); }
+ul#results-container mark {
+  background: transparent;
+  color: var(--accent-strong);
+  font-weight: 700;
+  padding: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--brand-pink);
+  text-underline-offset: 2px;
+}
+.search-empty { padding: 10px 12px; color: var(--text-muted); font-size: 14px; }
