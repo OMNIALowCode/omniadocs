@@ -748,3 +748,56 @@ ul#results-container mark {
 @media (max-width: 767px) {
   #search-demo-container ul#results-container { left: 20px; right: auto; }
 }
+
+/* ---------- 21. Breadcrumbs ---------- */
+.omnia-breadcrumb { margin: 18px 0 0; font-size: 13px; }
+.omnia-breadcrumb ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 0; }
+.omnia-breadcrumb li { display: inline-flex; align-items: center; margin: 0; color: var(--text-muted); max-width: none; }
+.omnia-breadcrumb li + li::before { content: "\203A"; margin: 0 8px; color: var(--text-muted); opacity: .7; }
+.omnia-breadcrumb a { color: var(--text-muted); }
+.omnia-breadcrumb a:hover { color: var(--accent-strong); }
+.omnia-breadcrumb li[aria-current="page"] { color: var(--text); font-weight: 600; }
+.omnia-breadcrumb + .post-header .post-title-main { margin-top: 8px; }
+
+/* ---------- 22. Click-to-zoom images ---------- */
+img.zoomable { cursor: zoom-in; transition: box-shadow .15s, border-color .15s; }
+img.zoomable:hover { box-shadow: var(--shadow-md); border-color: var(--accent); }
+html.img-zoom-open { overflow: hidden; }
+#img-zoom {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(8, 12, 18, 0.93);
+  cursor: zoom-out;
+}
+#img-zoom[hidden] { display: none; }
+#img-zoom img {
+  max-width: 96vw;
+  max-height: 92vh;
+  width: auto;
+  height: auto;
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  cursor: default;
+}
+.img-zoom-close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  font-size: 28px;
+  line-height: 1;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.img-zoom-close:hover, .img-zoom-close:focus { background: rgba(255, 255, 255, 0.28); }
+@media print { .omnia-breadcrumb { display: none; } #img-zoom { display: none !important; } }

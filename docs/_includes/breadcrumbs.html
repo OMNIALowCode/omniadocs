@@ -1,0 +1,57 @@
+{% comment %}
+  Breadcrumbs built from the sidebar data (same source as the left menu):
+  Home > section > [sub-section] > current page.
+  Section names are not pages, so they are shown as text. Nothing is rendered when the
+  page is not in its sidebar (home page, 404, ...).
+{% endcomment %}
+{% assign bc_entries = site.data.sidebars[page.sidebar].entries %}
+{% assign bc_found = false %}
+{% assign bc_section = "" %}
+{% assign bc_sub = "" %}
+{% if bc_entries and page.url != "/" and page.url != "/index.html" %}
+{% for entry in bc_entries %}
+{% for folder in entry.folders %}
+{% if bc_found == false and folder.output contains "web" %}
+{% for item in folder.folderitems %}
+{% if bc_found == false %}
+{% if item.url == page.url %}
+{% assign bc_found = true %}{% assign bc_section = folder.title %}{% assign bc_item_title = item.title %}
+{% else %}
+{% for sub in item.subfolders %}
+{% for subitem in sub.subfolderitems %}
+{% if bc_found == false and subitem.url == page.url %}
+{% assign bc_found = true %}{% assign bc_section = folder.title %}{% assign bc_sub = sub.title %}{% assign bc_item_title = subitem.title %}
+{% endif %}
+{% endfor %}
+{% endfor %}
+{% endif %}
+{% endif %}
+{% endfor %}
+{% endif %}
+{% endfor %}
+{% endfor %}
+{% endif %}
+{% assign bc_title = page.title %}
+{% if page.title == "OMNIA 3" and bc_item_title %}{% assign bc_title = bc_item_title %}{% endif %}
+{% assign bc_sub_url = "" %}
+{% comment %} Language reference pages (pages/omnia3/Languages/<LANG>/<Name>.md) hang under their language page in the menu, not as items of their own. {% endcomment %}
+{% if bc_found == false and page.path contains "/Languages/" %}
+{% assign bc_parts = page.path | split: "/" %}
+{% assign bc_lang_index = bc_parts.size | minus: 2 %}
+{% assign bc_lang = bc_parts[bc_lang_index] %}
+{% if bc_lang != "Languages" %}
+{% assign bc_found = true %}{% assign bc_section = "Languages" %}{% assign bc_sub = bc_lang %}
+{% assign bc_sub_url = "omnia3_languages_" | append: bc_lang | append: ".html" %}
+{% if page.title == "OMNIA 3" %}{% assign bc_title = page.name | remove: ".md" | remove: ".html" %}{% endif %}
+{% endif %}
+{% endif %}
+{% if bc_found %}
+<nav class="omnia-breadcrumb" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html"><i class="fa fa-home" aria-hidden="true"></i><span class="sr-only">Home</span></a></li>
+    {% if bc_section != "" %}<li><span>{{ bc_section }}</span></li>{% endif %}
+    {% if bc_sub != "" %}<li>{% if bc_sub_url != "" %}<a href="{{ bc_sub_url }}">{{ bc_sub }}</a>{% else %}<span>{{ bc_sub }}</span>{% endif %}</li>{% endif %}
+    <li aria-current="page">{{ bc_title }}</li>
+  </ol>
+</nav>
+{% endif %}
