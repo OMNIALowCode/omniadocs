@@ -411,7 +411,7 @@ div.highlighter-rouge,
   border: 1px solid var(--border);
   border-radius: var(--radius);
 }
-pre { padding: 14px 16px; font-size: 13.5px; line-height: 1.55; }
+pre { padding: 12px 16px; font-size: 13px; line-height: 1.5; word-break: normal; overflow-wrap: break-word; }
 pre code, .highlight pre, div.highlighter-rouge pre {
   background: transparent; border: 0; padding: 0; color: inherit; font-size: inherit;
 }
@@ -801,3 +801,24 @@ html.img-zoom-open { overflow: hidden; }
 }
 .img-zoom-close:hover, .img-zoom-close:focus { background: rgba(255, 255, 255, 0.28); }
 @media print { .omnia-breadcrumb { display: none; } #img-zoom { display: none !important; } }
+
+/* ---------- 23. Compact code blocks and copy button ---------- */
+/* Bootstrap sets word-break: break-all on pre, which splits words ("--environm|ent"). */
+pre, pre code { word-break: normal; overflow-wrap: break-word; }
+pre code { font-size: inherit; }
+/* keep text clear of the button */
+pre.has-copy-button,
+div.has-copy-button pre { padding-right: 48px; }
+/* icon-only button; the "Copy" label appears on hover, focus and after copying */
+.copy-code-btn { top: 6px; right: 6px; padding: 3px 7px; gap: 0; opacity: 0.65; }
+.copy-code-btn .copy-code-label {
+  max-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: max-width .15s, margin .15s;
+}
+.has-copy-button:hover .copy-code-btn .copy-code-label,
+.copy-code-btn:hover .copy-code-label,
+.copy-code-btn:focus-visible .copy-code-label,
+.copy-code-btn.is-copied .copy-code-label { max-width: 90px; margin-left: 6px; }
+@media (hover: none) { .copy-code-btn { opacity: 1; } }

@@ -29,6 +29,25 @@
     });
   }
 
+  // Source markdown often indents the content of a fenced block, which shows up as
+  // blank space before the code (and in the copied text). Remove the common indent and
+  // the blank edges. Only plain-text blocks are touched: highlighted markup is left alone.
+  function dedent(pre) {
+    var code = pre.querySelector("code");
+    if (!code || code.children.length) { return; }
+    var lines = code.textContent.replace(/\r/g, "").replace(/\t/g, "    ").split("\n");
+    while (lines.length && !lines[0].trim()) { lines.shift(); }
+    while (lines.length && !lines[lines.length - 1].trim()) { lines.pop(); }
+    if (!lines.length) { return; }
+    var indent = Infinity;
+    lines.forEach(function (l) {
+      if (l.trim()) { indent = Math.min(indent, l.match(/^ */)[0].length); }
+    });
+    code.textContent = lines.map(function (l) {
+      return l.slice(indent === Infinity ? 0 : indent).replace(/\s+$/, "");
+    }).join("\n");
+  }
+
   function addCopyButtons() {
     var blocks = document.querySelectorAll(".post-content pre");
     Array.prototype.forEach.call(blocks, function (pre) {
@@ -37,6 +56,7 @@
       if (host.getAttribute("data-copy-ready")) { return; }
       host.setAttribute("data-copy-ready", "true");
       host.classList.add("has-copy-button");
+      dedent(pre);
 
       var btn = document.createElement("button");
       btn.type = "button";
