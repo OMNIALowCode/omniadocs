@@ -704,3 +704,47 @@ ul#results-container mark {
   text-underline-offset: 2px;
 }
 .search-empty { padding: 10px 12px; color: var(--text-muted); font-size: 14px; }
+
+/* ---------- 20. Search results: isolate from the global ".nav" rules ----------
+   The results list lives inside ul.navbar-nav (a ".nav"), so customstyles.css
+   rules such as ".nav li > a > span" (float, 19px, caret) and ".nav li a"
+   (padding, borders, background) leak into it. Reset them here. */
+#search-demo-container ul#results-container li > a {
+  display: block;
+  float: none;
+  margin: 0;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.35;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  white-space: normal;
+  text-decoration: none;
+}
+#search-demo-container ul#results-container li > a > span {
+  float: none;
+  display: block;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+#search-demo-container ul#results-container li > a > span:after { content: none; }
+#search-demo-container ul#results-container li > a > .search-title { font-size: 14px; font-weight: 650; color: var(--text); }
+#search-demo-container ul#results-container li > a > .search-snippet { margin-top: 2px; font-size: 12.5px; font-weight: 400; color: var(--text-muted); }
+#search-demo-container ul#results-container li.is-active > a,
+#search-demo-container ul#results-container li > a:hover { background-color: var(--accent-soft); }
+#search-demo-container ul#results-container li.is-active > a > .search-title { color: var(--accent-strong); }
+#search-demo-container ul#results-container li + li { margin-top: 2px; }
+#search-demo-container ul#results-container mark { font-weight: 700; font-size: inherit; }
+#search-demo-container ul#results-container li.search-empty { padding: 10px 12px; font-size: 14px; color: var(--text-muted); }
+
+/* the search box sits at the right edge of the header, so open the results leftwards */
+@media (min-width: 768px) {
+  #search-demo-container ul#results-container { left: auto; right: 0; }
+}
+@media (max-width: 767px) {
+  #search-demo-container ul#results-container { left: 20px; right: auto; }
+}
