@@ -65,15 +65,14 @@ If you do not have a tenant yet, please follow the steps of the [Tenant Creation
 
 4.  Copy the following Json as the request body:
 
-        ````
-
+   ````
     {% raw %}
     {
     "\_code":"AnalogSound",
     "\_name":"Analog Sound Inc."
     }
     {% endraw %}
-    ````
+   ````
 
         <p align="center">
             <img src="/images/tutorials/apiclient/POSTresponse.jpg" alt="Pos tresponse">
