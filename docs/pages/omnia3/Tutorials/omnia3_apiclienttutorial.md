@@ -68,15 +68,15 @@ If you do not have a tenant yet, please follow the steps of the [Tenant Creation
    ````
     {% raw %}
     {
-    "\_code":"AnalogSound",
-    "\_name":"Analog Sound Inc."
+       "_code":"AnalogSound",
+       "_name":"Analog Sound Inc."
     }
     {% endraw %}
    ````
 
-        <p align="center">
-            <img src="/images/tutorials/apiclient/POSTresponse.jpg" alt="Pos tresponse">
-        </p>
+  <p align="center">
+      <img src="/images/tutorials/apiclient/POSTresponse.jpg" alt="Post response">
+  </p>
 
 5.  Click on send and check the OMNIA API's response. If request was made successfully, a 201 Created status code is the expected result. Validate the response - it should return a JSON object showing what was created.
 
