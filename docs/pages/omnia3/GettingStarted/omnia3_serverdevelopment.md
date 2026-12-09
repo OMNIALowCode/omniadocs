@@ -53,9 +53,9 @@ Note the flag `"--build"`, it ensures a new Tenant's Build is created. If you **
 
 **Example:**
 
-    ```
-        omnia-cli model apply --subscription local --tenant mytenant --environment PRD
-    ```
+```
+    omnia-cli model apply --subscription local --tenant mytenant --environment PRD
+```
 
 ## 4. Debug
 
