@@ -44,11 +44,11 @@ Other than these, there are some special behaviours:
 
 - **Before Collection Entity Initialize**: Executes when a new entity is added to a collection, before its Initialize behaviour (only applies to forms);
 
-      - **_Example of usage_**: Allocate the value of a Parent's _(this)_ property to a collection's Child _(entry)_ property:
+  - **_Example of usage_**: Allocate the value of a Parent's _(this)_ property to a collection's Child _(entry)_ property:
 
-      	```javascript
-      	entry.company = this.name;
-      	```
+    ```javascript
+    entry.company = this.name;
+    ```
 
 - **On Select**: Executes when an Menu Entry is selected (only applies to menus);
 - **On Click**: Executes when a Button is clicked (only applies to buttons);
