@@ -46,7 +46,7 @@ Other than these, there are some special behaviours:
 
       - **_Example of usage_**: Allocate the value of a Parent's _(this)_ property to a collection's Child _(entry)_ property:
 
-      	```Javascript
+      	```javascript
       	entry.company = this.name;
       	```
 

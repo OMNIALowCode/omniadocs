@@ -59,7 +59,7 @@ A behaviour code expression is transformed into a JavaScript function. These fun
 
 - Page Behaviour
 
-```Javascript
+```javascript
 initialize({ context, variables, urlParameters, refs }) {
     //add your code here
 }
@@ -74,7 +74,7 @@ initialize({ context, variables, urlParameters, refs }) {
 
 - Element Behaviour
 
-```Javascript
+```javascript
 _descriptionInput_OnChange({ context, variables, urlParameters, refs, indexes, currentElement, currentIndex }, params){
     //add your code here
  }
@@ -133,7 +133,7 @@ Each page has a _Scripts_ code area that can be used to define JavaScript functi
 
 The script is composed by a class named after the page. The custom code must be added inside this class.
 
-```Javascript
+```javascript
 class CompanyFormPageScripts {
     showAlert(message) {
         alert(message);
@@ -145,7 +145,7 @@ const companyFormPage = new CompanyFormPageScripts();
 
 The developed functions can be called from any page code expression as follows:
 
-```Javascript
+```javascript
 companyFormPage.showAlert("Hello World!");
 ```
 
@@ -225,7 +225,7 @@ Variables can be used in a page in two different ways:
 
 Variables can be accessed on Javascript code. They are available on _variables_ object, and its value can be read or set.
 
-```Javascript
+```javascript
 function companyFormPage_Initialize({ context, variables, urlParameters, refs }, params) {
     variables.myFirstVariable = "My variable value";
     alert(variables.myFirstVariable);
@@ -257,7 +257,7 @@ Url Parameters can be used in a page in two different ways:
 
 Url Parameters can be used on Code Expressions within the page. They are available on _urlParameters_ object.
 
-```Javascript
+```javascript
 function companyFormPage_Initialize({ context, variables, urlParameters, refs }, params) {
     const codevalue = urlParameters.code;
 }
@@ -276,7 +276,7 @@ On modeler, navigate to a page and access a Behaviour:
 
 Given that we have a model Script with name _Notifications_ and a function _showAlert_, we can call this function using the following code:
 
-```Javascript
+```javascript
 notification.showAlert("Hello World!");
 ```
 

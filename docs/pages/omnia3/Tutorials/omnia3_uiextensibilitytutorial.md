@@ -39,7 +39,7 @@ It is necessary to have completed the steps in the [Beginner tutorial](omnia3_be
 
 4. Now let's select the main document, check the **Properties** tab on the right sidebar, and create a new _Initialize_ behaviour and paste the following code:
 
-   ```JavaScript
+   ```javascript
    function setAllElementsAsReadOnly(elements, data) {
       for (const element of Object.values(elements)) {
          element.attributes.isReadOnly = true;

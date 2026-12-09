@@ -154,7 +154,7 @@ Other information might be necessary when adding inputs:
 
   _Note: Data source data can also be set on UI behaviours. Example:_
 
-  ```Javascript
+  ```javascript
   this._metadata.elements.myInput.attributes.dataSource = "YourDataSource";
   ```
 
@@ -171,14 +171,14 @@ The Lists contained within a Dashboard can be programmatically modified in run-t
 
 - The **disableLoad** attribute can be used to prevent the list from automatically load after the dashboard initialization.
 
-```Javascript
+```javascript
     // Inside dashboard onInitialize method
     this._metadata.elements.yourList.attributes.disableLoad = true;
 ```
 
 - The **queryParameters** attribute allows you to set parameters of the Query that is executed by the List:
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.attributes.queryParameters = {
         ageLeftBoundary: 21,
         ageRightBoundary: 39
@@ -187,7 +187,7 @@ The Lists contained within a Dashboard can be programmatically modified in run-t
 
 - The **filters** attribute lets you set the List filters (i.e., those that are applied to the data the query returns. This filters are normally set by users on list headers):
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.attributes.filters = {
         _code: {
             operator: "EqualTo",
@@ -202,7 +202,7 @@ The Lists contained within a Dashboard can be programmatically modified in run-t
 
 - The **sorting** attribute enables the definition of the column sorting order:
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.attributes.sorting = [
         {
             column: "_code",
@@ -217,67 +217,67 @@ The Lists contained within a Dashboard can be programmatically modified in run-t
 
 - The **dataSource** attribute allows you to force a Data Source on a List:
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.attributes.dataSource = "YourDataSource";
 ```
 
 - The **disableFilters** attribute can be used to prevent the user from overriding the List Filters:
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.attributes.disableFilters = true;
 ```
 
 - The **disableSorting** attribute can be used to prevent the user from overriding the List Sorting.
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.attributes.disableSorting = true;
 ```
 
 - The **disableDataSourceSelection** attribute can be used to prevent the user from changing the List Data Source when multiple Data Sources are in use.
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.attributes.disableDataSourceSelection = true;
 ```
 
 - The **disableRefreshButton** attribute can be used to hide the refresh button located on the list footer.
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.attributes.disableRefreshButton = true;
 ```
 
 - The **disablePaginationButtons** attribute can be used to hide the pagination info and navigation buttons (i.e., first, previous next and last page) located on the list footer.
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.attributes.disablePaginationButtons = true;
 ```
 
 - The **disableOptionMenu** attribute can be used to hide the options menu (e.g. export as csv) button located on the list footer.
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.attributes.disableOptionMenu = true;
 ```
 
 - The **disableExportAutoDismiss** attribute can be used to disable the toast notification auto dismiss on _Export to CSV_.
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.attributes.disableExportAutoDismiss = true;
 ```
 
 - The **exportTimeToDismiss** attribute can be used to change the default toast dismiss time (5000ms).The unit is milliseconds
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.attributes.exportTimeToDismiss = 10000;
 ```
 
 - The **exportFileName** attribute can be used to change the name of the exported CSV file.
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.attributes.exportFileName = 'myNewFile.csv';
 ```
 
 - The **load()** method forces the List to obtain and present the data:
 
-```Javascript
+```javascript
     this._metadata.elements.yourList.load();
 ```
 
@@ -285,7 +285,7 @@ The Lists contained within a Dashboard can be programmatically modified in run-t
 
 To set the list export configuration when the user clicks the _Export to CSV_ option, the following code can be added to the _onCsvExport_ event:
 
-```JavaScript
+```javascript
     parameters.autoDismiss = false; //if set to true, the toast will only be dismissed by user action. If set, timeToDismiss parameter will be ignored
     parameters.timeToDismiss = 1000; //time to dismiss the toast set to 10000ms
     parameters.fileName = 'myExportedList.csv'; //the name of the exported file
@@ -303,7 +303,7 @@ Click [here](omnia3_modeler_uibehaviours.html), to know more about user interfac
 
 THe dashboard can be refreshed by calling its metadata _refresh_ function:
 
-```JavaScript
+```javascript
     this._metadata.refresh();
 ```
 
@@ -311,7 +311,7 @@ THe dashboard can be refreshed by calling its metadata _refresh_ function:
 
 In this sample, the auto refresh interval is set to 30 seconds:
 
-```JavaScript
+```javascript
     this._metadata.attributes.autoRefreshInterval = 30;
 ```
 
@@ -321,13 +321,13 @@ _Note: The unit of measure of autoRefreshInterval property's value is the second
 
 The **refreshOption** dashboard attribute is used to set the visibility of the dashboard's predefined "refresh" button:
 
-```JavaScript
+```javascript
     this._metadata.attributes.refreshOption = "hidden";
 ```
 
 In order to set the button to visible:
 
-```JavaScript
+```javascript
     this._metadata.attributes.refreshOption = "visible";
 ```
 
@@ -335,12 +335,12 @@ In order to set the button to visible:
 
 The **addNewOption** dashboard attribute is used to set the visibility of the dashboard's predefined "Create new" button:
 
-```JavaScript
+```javascript
     this._metadata.attributes.addNewOption = "hidden";
 ```
 
 In order to set the button to visible:
 
-```JavaScript
+```javascript
     this._metadata.attributes.addNewOption = "visible";
 ```

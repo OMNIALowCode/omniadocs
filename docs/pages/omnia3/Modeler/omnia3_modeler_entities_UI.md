@@ -169,7 +169,7 @@ Because OMNIA WebApp is following the JavaScript best practices, the elements' n
 
 In the following sample, to access the value representing the attribute _TotalAmount_, is used the _totalAmount_ property.
 
-```JavaScript
+```javascript
     this.totalAmount
 ```
 
@@ -177,7 +177,7 @@ In the following sample, to access the value representing the attribute _TotalAm
 
 In this sample, base element _\_code_ is set as hidden:
 
-```JavaScript
+```javascript
     this._metadata.elements._code.isHidden = true;
 ```
 
@@ -185,7 +185,7 @@ In this sample, base element _\_code_ is set as hidden:
 
 In this sample, base element _\_code_ is set as read only:
 
-```JavaScript
+```javascript
     this._metadata.elements._code.attributes.isReadOnly = true;
 ```
 
@@ -193,7 +193,7 @@ In this sample, base element _\_code_ is set as read only:
 
 In this sample, element _email_ is set as required:
 
-```JavaScript
+```javascript
     this._metadata.elements.email.attributes.min = "1";
 ```
 
@@ -201,7 +201,7 @@ In this sample, element _email_ is set as required:
 
 In this sample, custom element _supplier_ size is changed:
 
-```JavaScript
+```javascript
     this._metadata.elements.supplier.size = 1;
 ```
 
@@ -211,7 +211,7 @@ Click [here](omnia3_modeler_entities_ui.html#lists-and-grid-columns), to know mo
 
 In this sample, custom element _supplier_ value is changed:
 
-```JavaScript
+```javascript
     this.supplier = "S001";
 ```
 
@@ -219,7 +219,7 @@ In this sample, custom element _supplier_ value is changed:
 
 In this sample a message is removed, and added, to the base element _\_code_:
 
-```JavaScript
+```javascript
     this._metadata.elements._code.removeMessage('validation');
     if(this._code === '')
         this._metadata.elements._code.addMessage('My error message', 'error', 'validation');
@@ -233,7 +233,7 @@ _Note_: There are only two types of messages available, as shown in the previous
 
 In this sample, the default entity options _Save_, _Show history_, _Delete record_ and _Destroy sensitive data_ are set as hidden:
 
-```JavaScript
+```javascript
     // Hide History option
     this._metadata.attributes.showHistoryOption = "hidden";
     // or Disable History option
@@ -259,7 +259,7 @@ In this sample, the default entity options _Save_, _Show history_, _Delete recor
 
 In this sample, the user will be redirected to another page of the application, using an existing function of the Form/Dashboard _context_:
 
-```JavaScript
+```javascript
     // The application will be redirected to the dashboard of the entity Employee
     this._context.redirectToApplicationAddress('Employee');
 ```
@@ -268,7 +268,7 @@ In this sample, the user will be redirected to another page of the application, 
 
 In this sample, the behaviour returns a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise){:target="\_blank"}, that will allow the behaviour to execute asynchronously:
 
-```JavaScript
+```javascript
     return new Promise(
         (resolve) => {
             // your code here
@@ -281,7 +281,7 @@ In this sample, the behaviour returns a [Promise](https://developer.mozilla.org/
 
 In this sample, the container _myContainer_ is set as opened:
 
-```JavaScript
+```javascript
     //set isOpen as 'true' to open and as 'false' to close the container
     this._metadata.elements.myContainer.attributes.isOpen = 'true';
 ```
@@ -291,7 +291,7 @@ In this sample, the container _myContainer_ is set as opened:
 Inputs give you an attribute to control an internal loader. This is particularly useful when a triggered C# behaviour will change the value of other elements and we want to inform the user that something is happening relative to that element.
 You will be responsible to enable and disable the loader. Example: enable, or disable, it when a given element changes its value [in the UI After Change behaviour](omnia3_modeler_uibehaviours.html#2-types-of-behaviours).
 
-```JavaScript
+```javascript
     this._metadata.elements._description.attributes.isLoading = true;
 ```
 
@@ -302,7 +302,7 @@ You will be responsible to enable and disable the loader.
 
 Example: enable it when a given element changes its value and a HTTP request is made to retrieve additional data. Disable it when the HTTP request is processed and its data applied to the attributes
 
-```JavaScript
+```javascript
 
     //Enable loader
     this._metadata.attributes.isLoading = true;
@@ -320,7 +320,7 @@ A toast with the same look as the ones used by the platform can be launched with
 
 Example on how to show a toast with a custom message
 
-```JavaScript
+```javascript
 
     /*Parameters:
         Style. Possible values: INFO, SUCCESS, WARNING, ERROR
@@ -339,7 +339,7 @@ Example on how to show a toast with a custom message
 
 On a `Page` , the function must be called as the following example:
 
-```JavaScript
+```javascript
 
     context.uiTools.showToast(context.uiTools.toastStyle.INFO, "Info Title", 'Info Message', true, 5000);
 
@@ -351,7 +351,7 @@ _applyUIChanges_ function can be used to force a new page render that will apply
 
 This function is useful to render changes from the execution of a async behaviour.
 
-```JavaScript
+```javascript
 
     //add a full page loader
     this._metadata.attributes.isLoading = true;
@@ -371,7 +371,7 @@ This function is useful to render changes from the execution of a async behaviou
 
 On a `Page` , the function must be called as the following example:
 
-```JavaScript
+```javascript
 
     context.uiTools.applyUIChanges();
 
@@ -381,7 +381,7 @@ On a `Page` , the function must be called as the following example:
 
 The following expression returns the view mode value (_create_ or _edit_):
 
-```JavaScript
+```javascript
     this._context.operation.viewModel
 ```
 
@@ -391,7 +391,7 @@ The following expression returns the view mode value (_create_ or _edit_):
 
 In this sample, the number of decimal places of the element _decimalField_ is set to a custom value _(3)_.
 
-```JavaScript
+```javascript
     this._metadata.elements.decimalField.attributes.precision = 3;
 ```
 
@@ -405,7 +405,7 @@ _Note 2: This only changes the number of decimal places in the interface. In ord
 
 In this sample, custom element _createdDate_ value is changed:
 
-```JavaScript
+```javascript
     this.createdDate = this._context.createMoment('2025-12-31');
 ```
 
@@ -415,7 +415,7 @@ _Note: For other ways of setting a date, please check [momentjs documentation](h
 
 In this sample, the date value of the attribute _dateField_ is retrieved on format _YYYY-MM-DD_.
 
-```JavaScript
+```javascript
     const formattedDate = this.dateField.format("YYYY-MM-DD");
 ```
 
@@ -429,7 +429,7 @@ _Note 2: This only retrieves the value on that format to be used on Javascript b
 
 In this sample, the lookup list of the attribute _employee_ is changed to a custom list:
 
-```JavaScript
+```javascript
     this._metadata.elements.employee.attributes.list = 'MyCustomEmployeeList';
 ```
 
@@ -437,7 +437,7 @@ In this sample, the lookup list of the attribute _employee_ is changed to a cust
 
 In this sample, the lookup list of the attribute _employee_ is filtered using the data (in the case, the value of _company_) of the current entity:
 
-```JavaScript
+```javascript
     this._metadata.elements.employee.attributes.listParameters = {
         company: this.company
     };
@@ -451,7 +451,7 @@ The page title is shown on the top right side of a form or dashboard.
 
 To set a page title add the following code:
 
-```JavaScript
+```javascript
     this._context.setPageTitle('My page Title');
 ```
 
@@ -463,7 +463,7 @@ Each part of a breadcrumb can link a different location, and optionally the _go 
 
 To set a breadcrumb add the following code:
 
-```JavaScript
+```javascript
 
     //instantiate a translator. Required only if we want to translate the breadcrumb
     const translator = this._context.getLanguageTranslator();
@@ -486,7 +486,7 @@ The code above sets a breadcrumb with three parts, where the first two have an a
 
 To set a breadcrumb that starts with an icon add the following code:
 
-```JavaScript
+```javascript
     this._context.setBreadcrumbText([{
             text: "Home",
             address: `/${this._context.tenant.code}/${this._context.tenant.environmentCode}`
@@ -499,7 +499,7 @@ To set a breadcrumb that starts with an icon add the following code:
 
 To set a breadcrumb with a custom _go back_ configuration add the following code:
 
-```JavaScript
+```javascript
     this._context.setBreadcrumbText([{
             text: "Home",
             address: `/${this._context.tenant.code}/${this._context.tenant.environmentCode}`
@@ -523,7 +523,7 @@ The _category_ can also be defined, in order to group the entries.
 
 In this sample, the entries of the element _calendar_ are set:
 
-```JavaScript
+```javascript
     this._metadata.elements.calendar.attributes.entries = [
         { date: '2025-12-25', title: 'Christmas', category: 'Holidays' },
         { date: '2025-12-23', title: 'Vacations: Mary Smith', category: 'EmployeeVacations' }
@@ -536,7 +536,7 @@ To each category is possible to define the _name_ (used as the unique identifier
 
 In this sample, the categories of the element _calendar_ are set:
 
-```JavaScript
+```javascript
     this._metadata.elements.calendar.attributes.categories = [
         { name: 'Category01', title: 'Le 1st category', color: '#d90dea', startAsInactive: true },
         { name: 'A', title: 'Le "A" category', color: '#259fb4', startAsInactive: false }
@@ -547,7 +547,7 @@ In this sample, the categories of the element _calendar_ are set:
 
 In this sample, the date where the calendar will be positioned when is initialized is set:
 
-```JavaScript
+```javascript
     this._metadata.elements.calendar.attributes.initialDate = '2025-01-06';
 ```
 
@@ -555,7 +555,7 @@ In this sample, the date where the calendar will be positioned when is initializ
 
 In this sample, the view in which the calendar is initialized is set:
 
-```JavaScript
+```javascript
     this._metadata.elements.calendar.attributes.initialView = 'year';
 ```
 
@@ -574,7 +574,7 @@ The following views are available:
 
 In this sample, the start and finish date is set. Dates outside the range are blocked
 
-```JavaScript
+```javascript
     this._metadata.elements.calendar.attributes.startsAt = '2025-01-01';
 
     this._metadata.elements.calendar.attributes.finishesAt = '2025-12-31';
@@ -584,7 +584,7 @@ In this sample, the start and finish date is set. Dates outside the range are bl
 
 In this sample, a function is added to the calendar metadata, in order to be executed every time the calendar's view is changed:
 
-```JavaScript
+```javascript
     this._metadata.elements.calendar.onDataRangeChange = (startDate, finishDate, view) => {
         // your code here
     }
@@ -596,7 +596,7 @@ In this sample, a function is added to the calendar metadata, in order to be exe
 
 In this sample, a function is added to the calendar metadata, in order to be executed every time a category is activated or deactivated:
 
-```JavaScript
+```javascript
     this._metadata.elements.calendar.onCategoryToggle = (category, isActive) => {
         // your code here
     }
@@ -608,7 +608,7 @@ In this sample, a function is added to the calendar metadata, in order to be exe
 
 In this sample, a function is added to the calendar metadata, in order to be executed every time a calendar event is clicked:
 
-```JavaScript
+```javascript
     this._metadata.elements.calendar.onFormOpen = (line) => {
         // your code here
     }
@@ -651,7 +651,7 @@ The ICS record can be customized using the calendar's event **On Event Export**.
 
 In this sample **DTSTART** and **DTEND** are been customized to include time get from the text attributes **start** and **end**:
 
-```JavaScript
+```javascript
     if (!isMapped || !dataEvent.date) return;
     if(exportType === 'ics'){
         delete exportEvent["DTSTART;VALUE=DATE"];
@@ -679,7 +679,7 @@ The Web Component instance will be available to interact with in the JS object a
 
 In this sample, a custom property's value of a Web Component is set:
 
-```JavaScript
+```javascript
     this.myWebComponent.theProperty = "The new value";
 ```
 
@@ -687,7 +687,7 @@ In this sample, a custom property's value of a Web Component is set:
 
 In this sample, a custom function of a Web Component is executed:
 
-```JavaScript
+```javascript
     this.myWebComponent.theFunction(parameter1, parameterN);
 ```
 
@@ -697,7 +697,7 @@ In this sample, a custom function of a Web Component is executed:
 
 In this sample, we're adding a new line to the collection named _myCollection_ and setting some data:
 
-```JavaScript
+```javascript
     this.addTo_myCollection(this._context.cloneObject(this._metadata.elements.myCollection), true).then((newRecord) => {
         newRecord._resource = "P001";
         newRecord._provider = "S001";
@@ -710,7 +710,7 @@ In this sample, we're adding a new line to the collection named _myCollection_ a
 
 In this sample, the options to remove or add records of custom element _collection_ are changed based on a condition:
 
-```JavaScript
+```javascript
     // Disable options
     this._metadata.elements.collection.attributes.addEntry = "disabled";
     this._metadata.elements.collection.attributes.removeEntry = "disabled";
@@ -729,7 +729,7 @@ In this sample, the options to remove or add records of custom element _collecti
 This feature only applies to the inner elements of a collection element.
 In this sample, the element _notes_ (which is an inner element of _collection_) is placed in the details area:
 
-```JavaScript
+```javascript
     this._metadata.elements.collection.elements.notes.attributes.isDetails = true;
 ```
 
@@ -737,7 +737,7 @@ In this sample, the element _notes_ (which is an inner element of _collection_) 
 
 In this sample, the details area of the first line of the collection _collection_ is set as opened:
 
-```JavaScript
+```javascript
     //set isDetailsOpen as 'true' to open and as 'false' to close the collection details area
     this.collection[0]._metadata.attributes.isDetailsOpen = 'true';
 ```
@@ -754,7 +754,7 @@ The grid details area expansion can assume the following behaviours:
 
 In this sample, the details area is set to expand the line being worked on:
 
-```JavaScript
+```javascript
     //set detailsExpandability as 'expandCurrentLine'
     this._metadata.collection.attributes.detailsExpandability = 'expandCurrentLine';
 ```
@@ -765,7 +765,7 @@ This feature only applies to grids that contain at least one inner element of ty
 
 In this sample we're enabling only one element named _product_ (which is an inner reference element of _collection_) for multiple selection:
 
-```JavaScript
+```javascript
     this._metadata.elements.collection.attributes.multipleSelection = [
         { name: "product" }
     ];
@@ -773,7 +773,7 @@ In this sample we're enabling only one element named _product_ (which is an inne
 
 To set more elements, simply add then to the multipleSelection list:
 
-```JavaScript
+```javascript
     this._metadata.elements.collection.attributes.multipleSelection = [
         { name: "product" },
         { name: "resource" },
@@ -783,7 +783,7 @@ To set more elements, simply add then to the multipleSelection list:
 
 In the sample below, the element _product_ uses the custom Data Source _externalDatabase_:
 
-```JavaScript
+```javascript
     this._metadata.elements.collection.attributes.multipleSelection = [
         { name: "product", dataSource: this.externalDatabase },
         { name: "resource" },
@@ -795,7 +795,7 @@ When the Data Source is not static, meaning it can change depending in another e
 
 In this sample the element _database_ (which is **not** an inner element of _collection_, but another element of the Form) defines the Data Source of the _product_ element:
 
-```JavaScript
+```javascript
     this._metadata.elements.collection.attributes.multipleSelection = [
         { name: "product", dataSourceAttribute: "database" },
         { name: "resource" },
@@ -832,7 +832,7 @@ The following properties are available when declaring a new modal instance:
 
 How to declare a modal:
 
-```JavaScript
+```javascript
     //Modal to open a dashboard
     const modal = {
         name: "TermsOfServiceDashboard",
@@ -840,7 +840,7 @@ How to declare a modal:
     }
 ```
 
-```JavaScript
+```javascript
     //Modal to open a form
     const modal = {
         name: "SupplierForm",
@@ -857,7 +857,7 @@ How to declare a modal:
     }
 ```
 
-```JavaScript
+```javascript
     //Modal to open a list
     const modal = {
         name: "SuppliersByCountryList",
@@ -884,7 +884,7 @@ How to declare a modal:
     }
 ```
 
-```JavaScript
+```javascript
     //Modal to open a page
     const modal = {
         name: "SupplierPage",
@@ -899,7 +899,7 @@ How to declare a modal:
     }
 ```
 
-```JavaScript
+```javascript
     //Modal that requests a confirmation from the user
     const modal = {
         name: "DeleteConfirmationModal",
@@ -913,7 +913,7 @@ How to declare a modal:
     }
 ```
 
-```JavaScript
+```javascript
     //Modal that allows the user to input a text
     const modal = {
         name: "CommentInputMessageModal",
@@ -929,7 +929,7 @@ How to declare a modal:
     }
 ```
 
-```JavaScript
+```javascript
     //Modal to export a query to CSV
     const modal = {
         name: "SuppliersByCountryExportModal",
@@ -978,21 +978,21 @@ How to declare a modal:
 
 To open the modal on a `Dashboard` or `Form` use the following code:
 
-```JavaScript
+```javascript
     // The 'modal' argument is the constant you created with the properties above
     this._context.openModal(modal);
 ```
 
 Finally, to open a modal on a `Page` use the following code:
 
-```JavaScript
+```javascript
     // The 'modal' argument is the constant you created with the properties above
     context.uiTools.openModal(modal);
 ```
 
 In this sample, there's an example of the `onClose` callback:
 
-```JavaScript
+```javascript
     const modal = {
         ...,
         onClose: (result, args) => {
@@ -1008,7 +1008,7 @@ To close a modal on a specific behaviour you first need to declare the modal's `
 
 So, before opening the modal on a `UI Behaviour`, we recommend to create a **Universally Unique Identifier (UUID)** to differ modals from each other and be _certain_ that identifier isn't used in another instance. For that, use the following Javascript code logic:
 
-```JavaScript
+```javascript
     const id = this._context.createUUID();
 
     const modal = {
@@ -1023,7 +1023,7 @@ It's important to declare the `id` in a constant so you can re-use it in the fut
 
 To manually close the modal (for example, after changing a property) add the following code:
 
-```JavaScript
+```javascript
     // When the onClose function doesn't receive any arguments, simply close the modal using it's id.
     this._context.closeModal(id);
 
@@ -1038,7 +1038,7 @@ To manually close the modal (for example, after changing a property) add the fol
 
 In this sample it's explained how you can add functions (with or without parameters) and constants to the modal's parameters field:
 
-```JavaScript
+```javascript
     // The declaration of the modal, before using the 'this._context.openModal(modal)' method (explained above) to open it
     const modal = {
         ...
@@ -1059,7 +1059,7 @@ In this sample it's explained how you can add functions (with or without paramet
 
 In the sample below it's explained how to use the parameters:
 
-```JavaScript
+```javascript
     // Example on how to call a function with parameters
     this._metadata.parameters.functionWithParameters("example of a parameter");
 
@@ -1072,7 +1072,7 @@ In the sample below it's explained how to use the parameters:
 
 In this sample, it's verified if an entity is a modal or not:
 
-```JavaScript
+```javascript
     // This property is a boolean
     this._metadata.isModal;
 ```
@@ -1083,14 +1083,14 @@ Using Javascript code, a large number of browser features can be used, including
 
 The following examples show an interaction with the browser storage, using the _Context_ functions:
 
-```JavaScript
+```javascript
     // Add new data to the storage
     var data = { key1: "ABC", key2: 2.0, key3: true };
 
     this._context.storage.set("MyStorageKey", data);
 ```
 
-```JavaScript
+```javascript
     // Get data from the storage
     return this._context.storage.get("MyStorageKey").then(response => {
         if (response) {
@@ -1099,7 +1099,7 @@ The following examples show an interaction with the browser storage, using the _
     });
 ```
 
-```JavaScript
+```javascript
     // Remove data from the storage
     this._context.storage.remove("MyStorageKey");
 ```

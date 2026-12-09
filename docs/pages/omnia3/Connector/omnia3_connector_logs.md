@@ -23,7 +23,7 @@ The pre-defined minimum log level on Omnia Connector is *Information*. This mean
 
  A different minimum log level can be defined on Connector configuration file(**config.json**), and it is also possible to change the path of the log files. Example:
 
-```JavaScript
+```javascript
     "Logging": {
         "MinimumLevel": "Debug",
         "File": {

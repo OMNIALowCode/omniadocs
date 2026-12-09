@@ -18,7 +18,7 @@ The Scripts can be used to:
 
 Each Script generates a class, where you can write your code. The class name is composed by the name you defined with the suffix _Scripts_. Below we can see a example of the class generated for _MyLib_ script: 
 
-```Javascript
+```javascript
   /** 
  * You can invoke these class methods in the expression and behaviours code. Use the 'myLib' object to do it.
  */
@@ -53,7 +53,7 @@ The code developed on Scripts is available to be used on any other Javascript co
 
 Considering a Script named _Helpers_, with a function named _showAlert_ that shows a message.
 
-```Javascript
+```javascript
 /** 
  * You can invoke these class methods in the expression and behaviours code. Use the 'notification' object to do it.
  */
@@ -68,6 +68,6 @@ const notification = new NotificationScripts();
 
 To use this function, we just need to call it:
 
-```Javascript
+```javascript
 notification.showAlert("Hello World!");
 ```

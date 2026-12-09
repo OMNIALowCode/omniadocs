@@ -240,7 +240,7 @@ Accessing the context, it's possible to know the decision the user has selected.
 
 In the following sample is shown how to use the decision value in a condition.
 
-```JavaScript
+```javascript
 if(this._context.operation.decision === 'Accept'){
     ...
 }
@@ -250,6 +250,6 @@ if(this._context.operation.decision === 'Accept'){
 
 In this sample, the decision _myDecision_ is hidden from the decision selector:
 
-```JavaScript
+```javascript
     this._metadata.attributes.decisionSelector.elements.myDecision.isHidden = true;
 ```
