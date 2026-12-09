@@ -39,4 +39,4 @@ In addition to the Identity Server settings above, the following WebApp setting 
 
 * **Inactivity Time**: The maximum number of seconds a user can be idle on OMNIA WebApp before it is automatically signed out. The minimum allowed value is 30 seconds.
 
-**_Note: We suggest reading the [Identity Server 4 documentation](https://identityserver4.readthedocs.io/en/latest/topics/refresh_tokens.html) about Refresh Tokens to learn more about the configuration of these parameters_**
+**_Note: We suggest reading the [Identity Server 4 documentation](https://identityserver4.readthedocs.io/en/latest/topics/refresh_tokens.html) on Refresh Tokens to learn more about the configuration of these parameters_**
