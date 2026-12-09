@@ -35,8 +35,9 @@ In Identity Settings we can control Identity Server Parameters, namely:
 * **Refresh Token Type**: The type of the refresh token. If set to sliding, the sliding refresh token lifetime must be configured.
 * **Sliding Refresh Token Lifetime**: Maximum lifetime of the sliding refresh token (in seconds). The minimum allowed value is 300 seconds, and it must be equal or smaller than the refresh token lifetime.
 
-In addition to the Identity Server settings above, the following WebApp setting can be configured:
+In addition to the Identity Server settings above, the following settings can be configured:
 
 * **Inactivity Time**: The maximum number of seconds a user can be idle on OMNIA WebApp before it is automatically signed out. The minimum allowed value is 30 seconds.
+* **Disable "Welcome" email on user creation**: Disable OMNIA Platform _Welcome_ email when a new user is added.
 
 **_Note: We suggest reading the [Identity Server 4 documentation](https://identityserver4.readthedocs.io/en/latest/topics/refresh_tokens.html) on Refresh Tokens to learn more about the configuration of these parameters_**
