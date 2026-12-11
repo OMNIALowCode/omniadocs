@@ -8,6 +8,26 @@ folder: omnia3
 toc: false
 ---
 
+## [3.5.470](#3.5.470)
+
+Release Date: 2026-12-11
+
+### Issues:
+
+- Docker Dev Experience: Containers do not start correctly
+- Languages: fixed issue on adding languages whose culture identifier has three parts (includes a script component)
+- Modeler: Fixed calculation issue on statistics pane.
+- Modeler: Fixed issue on failing Builds when entities are removed
+- Mobile: Fixed error on lists of enums 
+
+### Implemented enhancements:
+
+- Security improvements
+- Management: On tenants, it is now possible to define the number of builds to keep. Builds over the configured limit are removed to save space.
+- Management: SMTP settings are now configurable on _Settings_
+- Email Notifications: Support SMTP Providers with OAuth2 Authentication
+- Dashboards: Added anchor navigation to Containers and Panels
+
 ## [3.5.454](#3.5.454)
 
 Release Date: 2026-08-05
