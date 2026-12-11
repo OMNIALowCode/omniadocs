@@ -10,6 +10,19 @@ toc: false
 
 Visit our [Downloads](/omnia3_downloads.html#connector) page to get the latest version.
 
+## [3.5.24](#3.5.24)
+
+Release Date: 2026-12-11
+
+### Issues:
+
+- Fixed connector files version issue
+
+### Implemented enhancements:
+
+- Upgraded packages
+- Stability improvements
+
 ## [3.5.22](#3.5.22)
 
 Release Date: 2026-08-31
